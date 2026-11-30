@@ -1,0 +1,40 @@
+{
+  "id": "054",
+  "slug": "ninni",
+  "title": "Ninni",
+  "characters": {
+    "MOM": "a young mother in her late twenties with long straight black hair, wearing a lilac dress and a cream knitted shawl",
+    "MAN": "a man of about thirty with straight black hair, wearing a grey hoodie",
+    "OLDMOM": "the same mother, now in her sixties with long straight grey hair, wearing a lilac dress and a cream knitted shawl"
+  },
+  "scenes": [
+    {
+      "text": "Annenin ninnisini hâlâ ezbere biliyorsun;\nhiç fark ettin mi?",
+      "prompt": "On a snowy night, in a small bedroom lit by a warm lamp, {MOM} sits beside a wooden cradle singing softly, moonlight and falling snow at the window."
+    },
+    {
+      "text": "Kimse sana öğretmedi;\no her gece yorgunluğuna rağmen söyledi.",
+      "prompt": "Late at night in the same small bedroom, {MOM} rests her head against the side of the wooden cradle, eyes half closed but still singing, the lamp turned low, snow outside."
+    },
+    {
+      "text": "Şimdi zor bir gecede,\nkendini onu mırıldanırken buluyorsun.",
+      "prompt": "On a snowy night in a city apartment, {MAN} sits alone on the edge of his bed by a window, eyes closed, calm, city lights and falling snow outside, a small lamp glowing."
+    },
+    {
+      "text": "Demek ki o, uzaktan da\nseni hâlâ uyutuyor.",
+      "prompt": "On a snowy night, {OLDMOM} sits by her window wrapped in her cream shawl, watching the falling snow with a gentle smile, a lamp glowing beside her."
+    },
+    {
+      "text": "Bu akşam ara, o ninniyi bir de ondan dinle.\nBunu annene gönder; sesini özlediğini bilsin.",
+      "prompt": "On a snowy night, {OLDMOM} sits in her armchair beside a warm lamp, a phone lying on the side table next to her, eyes closed, smiling and softly singing, snow outside the window."
+    }
+  ],
+  "caption": "Ninnini hatırlıyor musun?\n\nAnnenin sesi, uzaktayken bile seni uyutur. 🤍\n\nBunu annene gönder; sesini özlediğini bilsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#ninni",
+    "#annemözledim",
+    "#gurbet"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "050",
+  "slug": "musluk_sesi",
+  "title": "Musluk sesi",
+  "characters": {
+    "MOM": "a mother in her late thirties with dark brown hair in a loose bun, wearing a rose pink sweater and a pale blue apron",
+    "GIRL": "her daughter, a girl of about eight with a short dark brown bob, wearing a red cardigan",
+    "OLDMOM": "the same mother, now in her sixties with grey hair in a loose bun, wearing a rose pink sweater",
+    "WOMAN": "a woman of about thirty with a short dark brown bob, wearing a red coat"
+  },
+  "scenes": [
+    {
+      "text": "Annen ağlamayı hep mutfakta,\nmusluk sesinin altında yapardı.",
+      "prompt": "On a rainy evening in a small kitchen lit by a warm lamp, {MOM} stands at the sink with the water running, seen from behind, her head slightly bowed, rain streaking the window."
+    },
+    {
+      "text": "Sen içeri girince\nhemen yüzünü yıkar, gülümserdi.",
+      "prompt": "In a warm kitchen on a rainy evening, {GIRL} stands in the doorway on the left, and {MOM} on the right turns from the sink toward her with a gentle smile."
+    },
+    {
+      "text": "\"Soğan\" derdi.\nOysa tezgâhta hiç soğan yoktu.",
+      "prompt": "A quiet kitchen counter on a rainy evening with an empty wooden cutting board, a teapot and a plate of bread, a small lamp glowing, raindrops on the window behind."
+    },
+    {
+      "text": "Şimdi büyüdün;\no hâlâ derdini kimseye anlatmıyor.",
+      "prompt": "On a rainy evening, {OLDMOM} sits alone at the kitchen table by the window, looking out thoughtfully at the rain, a teapot on the table, warm lamp light."
+    },
+    {
+      "text": "Bu akşam ona sen sor: \"Sen nasılsın anne?\"\nBunu annene gönder; dinlemeye hazırsın.",
+      "prompt": "On a rainy evening at a kitchen table, {WOMAN} on the left sits close beside {OLDMOM} on the right, listening kindly while {OLDMOM} talks with a relieved smile, two teacups on the table, warm lamp light."
+    }
+  ],
+  "caption": "Annen nasıl, biliyor musun?\n\nAnnenin de dertleri var; sadece sana göstermiyor. 🤍\n\nBunu annene gönder; dinlemeye hazır olduğunu bilsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annelik",
+    "#fedakarlık",
+    "#annemesöz"
+  ]
+}

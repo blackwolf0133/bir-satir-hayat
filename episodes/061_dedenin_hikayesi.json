@@ -1,0 +1,40 @@
+{
+  "id": "061",
+  "slug": "dedenin_hikayesi",
+  "title": "Dedenin hikâyesi",
+  "characters": {
+    "GRANDPA": "a grandfather in his eighties with white hair, a short white beard and a flat grey cap, wearing a dark green wool vest",
+    "BOY": "his grandson, a boy of about ten with brown hair, wearing a red hoodie",
+    "MAN": "a man of about thirty with brown hair, wearing a red jacket"
+  },
+  "scenes": [
+    {
+      "text": "Dedenin hep anlattığı o hikâyenin\nsonunu hatırlıyor musun?",
+      "prompt": "On an autumn evening in a cozy living room, {GRANDPA} sits in an old armchair beside a lamp, smiling as if about to tell a story, rain on the window."
+    },
+    {
+      "text": "Her bayram aynı hikâye,\naynı yerde aynı kahkaha.",
+      "prompt": "In a cozy living room on an autumn evening, {GRANDPA} in the armchair on the left tells a story with a lively face, while {BOY} sits on the rug on the right rolling his eyes, lamp light."
+    },
+    {
+      "text": "Sen dinlemeyi bırakıp\nhep başka şeylere dalardın.",
+      "prompt": "On an autumn evening, {BOY} sits by the window looking out at the falling leaves, bored and distracted, the warm living room behind him."
+    },
+    {
+      "text": "Şimdi o hikâyeyi anlatmak istiyorsun;\nama sonu aklında yok.",
+      "prompt": "On an autumn night, {MAN} sits alone on a park bench under a tree with falling leaves, thoughtful, a street lamp glowing beside him."
+    },
+    {
+      "text": "Hikâyeler anlatanla yaşar; bu hafta dedeni dinle.\nBunu dedesini çok seven birine gönder.",
+      "prompt": "On an autumn afternoon in a garden, {GRANDPA} on the left sits in a garden chair under a tree telling a story and laughing, while {MAN} on the right leans forward listening closely, golden leaves falling."
+    }
+  ],
+  "caption": "Sonu neydi?\n\nDedenin hikâyesi, ona sen sorana kadar bekliyor. 🤍\n\nBunu dedesini çok seven birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#dede",
+    "#dedem",
+    "#anılar",
+    "#torun"
+  ]
+}

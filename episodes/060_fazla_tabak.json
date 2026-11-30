@@ -1,0 +1,40 @@
+{
+  "id": "060",
+  "slug": "fazla_tabak",
+  "title": "Fazla tabak",
+  "characters": {
+    "MOM": "a mother in her forties with brown hair in a neat bun, wearing a dark red knitted vest over a cream blouse",
+    "OLDMOM": "the same mother, now in her late sixties with white hair in a neat bun, wearing a dark red knitted vest over a cream blouse",
+    "SON": "a man of about thirty-five with short brown hair and glasses, wearing a navy blue sweater"
+  },
+  "scenes": [
+    {
+      "text": "Annen sofraya hâlâ fazla tabak koyuyor;\nalışkanlıktan değil.",
+      "prompt": "On a winter evening, {OLDMOM} sets plates around a long wooden dining table in a quiet house, a warm lamp above, snow falling outside the window."
+    },
+    {
+      "text": "Bir zamanlar o masa\nkahkahayla, kavgayla dolardı.",
+      "prompt": "A lively memory of a winter evening: a long wooden table full of plates, bread and glasses, chairs pulled out, {MOM} at the head of the table smiling broadly, warm golden lamp light."
+    },
+    {
+      "text": "Sonra sandalyeler\nbirer birer boşaldı.",
+      "prompt": "On a winter evening, the same long wooden table with empty chairs all around, {OLDMOM} sits alone at the far end, a single lamp glowing, snow outside the window."
+    },
+    {
+      "text": "O yine de her pazar,\nbelki biri gelir diye fazla pişiriyor.",
+      "prompt": "In a warm kitchen on a snowy Sunday, {OLDMOM} stands at the stove beside a big steaming pot, glancing hopefully toward the front door, lamp light."
+    },
+    {
+      "text": "Bu pazar o tabaklardan biri senin olsun.\nBunu annesinin sofrasını özleyen birine gönder.",
+      "prompt": "On a snowy evening, {SON} on the left sits at the long wooden table, while {OLDMOM} on the right sets a steaming pot on the table, smiling brightly, warm lamp light, snow outside."
+    }
+  ],
+  "caption": "Pazar sofrası boş mu?\n\nAnnen her pazar, biri gelir diye fazla pişiriyor. 🤍\n\nBunu annesinin sofrasını özleyen birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annesofrası",
+    "#pazarkahvaltısı",
+    "#özlem"
+  ]
+}

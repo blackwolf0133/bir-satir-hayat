@@ -1,0 +1,41 @@
+{
+  "id": "063",
+  "slug": "anahtar_sesi",
+  "title": "Anahtar sesi",
+  "characters": {
+    "DAD": "a father in his late thirties with short black hair and a neat black beard, wearing a grey work coat and a dark blue scarf",
+    "GIRL": "his daughter, a girl of about six with curly black hair, wearing a pink sweater",
+    "OLDDAD": "the same father, now in his late sixties with grey hair and a grey beard, wearing a dark blue cardigan",
+    "WOMAN": "a woman of about thirty with curly black hair, wearing a pink coat"
+  },
+  "scenes": [
+    {
+      "text": "Çocukken kapıda anahtar sesini duyunca\nneden koşardın?",
+      "prompt": "On a snowy winter evening, a warm apartment hallway with a wooden front door slightly opening, golden light, {GIRL} turning toward the door with a surprised happy face."
+    },
+    {
+      "text": "Çünkü o ses\n\"Baban geldi\" demekti.",
+      "prompt": "On a winter evening, {GIRL} runs happily down a hallway toward the front door, where {DAD} steps in with snow on his shoulders, warm light."
+    },
+    {
+      "text": "Yorgun da gelse,\nönce seni havaya kaldırırdı.",
+      "prompt": "In a warm hallway on a winter evening, {DAD} with his coat still on lifts {GIRL} up into the air, both laughing, snowflakes on his scarf."
+    },
+    {
+      "text": "Şimdi o, senin gelişini\naynı kapıda dinliyor.",
+      "prompt": "On a snowy evening, {OLDDAD} sits in an armchair facing the front door of a quiet hallway, listening patiently, a small lamp glowing beside him."
+    },
+    {
+      "text": "Bu hafta o kapıyı sen çal, koşan o olsun.\nBunu babasını özleyen birine gönder.",
+      "prompt": "On a snowy evening, {WOMAN} on the left stands at the open front door with snow on her coat, while {OLDDAD} on the right hurries toward her with open arms and a big smile, warm light."
+    }
+  ],
+  "caption": "Kapı çalındı mı?\n\nBir zamanlar sen koşardın; şimdi o bekliyor. 🤍\n\nBunu babasını özleyen birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#baba",
+    "#babam",
+    "#çocukluk",
+    "#özlem"
+  ]
+}

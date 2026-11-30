@@ -1,0 +1,41 @@
+{
+  "id": "062",
+  "slug": "biraz_usuttum",
+  "title": "Biraz üşüttüm",
+  "characters": {
+    "MOM": "a mother in her late thirties with curly chestnut hair, wearing a mustard yellow cardigan",
+    "KID": "her son, a boy of about seven with straight black hair, wearing striped pajamas",
+    "OLDMOM": "the same mother, now in her sixties with curly grey hair, wearing a mustard yellow cardigan",
+    "SON": "a man of about thirty with straight black hair, wearing a dark blue coat and a grey scarf"
+  },
+  "scenes": [
+    {
+      "text": "Annen hastalandığını\nsana hep en son söyler.",
+      "prompt": "On a snowy evening, {OLDMOM} sits on a sofa wrapped in a knitted blanket, a cup of herbal tea and a phone on the small table beside her, warm lamp light, snow at the window."
+    },
+    {
+      "text": "Sen çocukken ateşlendiğinde\nsabaha kadar başında otururdu.",
+      "prompt": "At night in a child's bedroom lit by a small lamp, {KID} sleeps under a thick blanket, while {MOM} sits in a chair beside the bed watching over him, snow falling outside."
+    },
+    {
+      "text": "Şimdi telefonda sesi kısık:\n\"Biraz üşüttüm, bir şey yok.\"",
+      "prompt": "On a winter evening, {OLDMOM} sits on the sofa wrapped in a knitted blanket, smiling bravely toward the phone lying on the table, a teapot beside it, lamp light."
+    },
+    {
+      "text": "Seni üzmemek için\no geceyi yine tek başına geçiriyor.",
+      "prompt": "Late at night, {OLDMOM} rests alone on the sofa under a knitted blanket, the lamp dimmed, snow falling quietly outside the window."
+    },
+    {
+      "text": "Bu kez ıhlamuru sen kaynat, başında sen otur.\nBunu annene gönder; yalnız olmadığını bilsin.",
+      "prompt": "On a snowy evening, {SON} on the left sets a steaming teapot on the small table, while {OLDMOM} on the right, wrapped in a blanket on the sofa, smiles warmly at him, lamp light."
+    }
+  ],
+  "caption": "Annen iyi mi?\n\nO hasta olduğunu bile seni üzmemek için saklar. 🤍\n\nBunu annene gönder; yalnız olmadığını bilsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annemiçin",
+    "#şefkat",
+    "#gurbet"
+  ]
+}

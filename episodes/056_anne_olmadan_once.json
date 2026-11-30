@@ -1,0 +1,42 @@
+{
+  "id": "056",
+  "slug": "anne_olmadan_once",
+  "title": "Anne olmadan önce",
+  "characters": {
+    "YOUNG": "a young woman of about twenty with long wavy black hair, wearing a sky blue dress",
+    "MOM": "the same woman in her late thirties with wavy black hair tied back, wearing a sky blue cardigan",
+    "KID": "her son, a little boy of about six with curly brown hair, wearing an orange sweater",
+    "OLDMOM": "the same woman in her sixties with wavy grey hair tied back, wearing a sky blue cardigan",
+    "SON": "a young man of about twenty-five with curly brown hair, wearing an orange scarf and a grey coat"
+  },
+  "scenes": [
+    {
+      "text": "Annen, senin annen olmadan önce kimdi?\nHiç sordun mu?",
+      "prompt": "In an autumn garden, {YOUNG} stands under a tree with golden leaves, looking dreamily toward the horizon, soft afternoon light."
+    },
+    {
+      "text": "Bir zamanlar o da senin yaşındaydı;\nresim yapmayı çok severdi.",
+      "prompt": "In an autumn garden with falling golden leaves, {YOUNG} paints a landscape at a wooden easel, smiling, a small table with paint jars beside her."
+    },
+    {
+      "text": "Sonra sen geldin;\nboyalar bir kutuya, kutu dolaba girdi.",
+      "prompt": "In a cozy bedroom on an autumn evening, {MOM} places a small wooden box on the top shelf of a wardrobe, a baby's cradle in the corner, lamp light."
+    },
+    {
+      "text": "Hayallerini kaybetmedi aslında;\nhepsini sana harcadı.",
+      "prompt": "In a warm living room on an autumn evening, {KID} draws with crayons at a low table, while {MOM} sits beside him watching proudly, lamp light, rain on the window."
+    },
+    {
+      "text": "Bu akşam ona gençliğini sor.\nBunu annene gönder; hayallerini sana anlatsın.",
+      "prompt": "On an autumn afternoon, {SON} on the left and {OLDMOM} on the right sit together at a garden table under a tree with falling leaves, an open wooden box of paints on the table, she laughs as she talks."
+    }
+  ],
+  "caption": "Annen kimdi?\n\nO da bir zamanlar hayalleri olan genç bir kızdı. 🤍\n\nBunu annene gönder; gençliğini sana anlatsın.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annelik",
+    "#hayaller",
+    "#fedakarlık"
+  ]
+}

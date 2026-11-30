@@ -1,0 +1,39 @@
+{
+  "id": "048",
+  "slug": "cicekli_gunaydin",
+  "title": "Çiçekli günaydın",
+  "characters": {
+    "OLDMOM": "a mother in her early sixties with short grey curly hair and small round glasses, wearing a teal knitted cardigan",
+    "DAUGHTER": "a young woman of about twenty-eight with long dark brown hair in a ponytail, wearing a mustard yellow sweater and a grey coat"
+  },
+  "scenes": [
+    {
+      "text": "Annenin yolladığı çiçekli günaydınlara\nen son ne zaman cevap verdin?",
+      "prompt": "On a cold winter dawn, {OLDMOM} stands at a small kitchen window watching the pink sunrise, a glass of tea and a phone lying on the wooden table beside her, a flowerpot on the window sill."
+    },
+    {
+      "text": "O, güneş doğmadan kalkar;\nsana en güzel çiçeği seçer.",
+      "prompt": "In a cozy kitchen at dawn, {OLDMOM} sits at the table smiling gently, looking down at the phone lying on the table, a pot of red geraniums on the window sill, soft golden light."
+    },
+    {
+      "text": "Sen görürsün,\n\"Sonra yazarım\" deyip unutursun.",
+      "prompt": "On a busy snowy city morning, {DAUGHTER} hurries along a sidewalk with a bag on her shoulder, people with umbrellas around her, street lamps still glowing."
+    },
+    {
+      "text": "O ise bütün gün\ntelefonu yanından ayırmaz.",
+      "prompt": "On a snowy afternoon, {OLDMOM} sits in an armchair by the window, a phone lying on the small table beside her, a basket of yarn at her feet, looking at the phone hopefully."
+    },
+    {
+      "text": "Yarın sabah ilk günaydın senden gitsin.\nBunu annene yolla, gülümsesin.",
+      "prompt": "On a sunny winter morning, {OLDMOM} sits at the kitchen table laughing with joy as she looks at the phone glowing softly on the table, a glass of tea beside it, snow sparkling outside the window."
+    }
+  ],
+  "caption": "Günaydına cevap verdin mi?\n\nAnnen her sabah seni çiçeklerle uyandırmaya çalışıyor. 🤍\n\nBunu annene yolla; yarın günaydın senden gitsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#günaydın",
+    "#annem",
+    "#evlat"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "057",
+  "slug": "otogar",
+  "title": "Otogar",
+  "characters": {
+    "DAD": "a father in his fifties with short grey hair and a thick dark mustache, wearing a brown corduroy jacket",
+    "DAUGHTER": "a young woman of about eighteen with long brown hair in a ponytail, wearing a green parka and a backpack",
+    "OLDDAD": "the same father, now in his seventies with white hair and a white mustache, wearing a brown corduroy jacket",
+    "GROWN": "the same daughter at about thirty with long brown hair, wearing a green coat"
+  },
+  "scenes": [
+    {
+      "text": "Baban seni otogarda yolcu ederken ağlamadı.\nArabaya binince ağladı.",
+      "prompt": "On a rainy autumn night, an old car parked alone under a street lamp in an empty bus station parking lot, {DAD} sitting inside behind the wheel with his head lowered, rain on the windshield."
+    },
+    {
+      "text": "\"Varınca ara\" dedi,\nsonra hemen sırtını dönüp yürüdü.",
+      "prompt": "On a rainy autumn evening at a bus station, {DAD} on the left pats the shoulder of {DAUGHTER} on the right, a bus waiting behind them, wet pavement shining under lamps."
+    },
+    {
+      "text": "Sen otobüsün camından\nonun ne kadar güçlü olduğunu düşündün.",
+      "prompt": "Seen from inside a bus through a window with raindrops, {DAD} stands upright on the platform outside with his hands in his pockets, lamp light, autumn rain."
+    },
+    {
+      "text": "Oysa arabada uzun süre\nmotoru çalıştırmadan oturdu.",
+      "prompt": "On a rainy autumn night, {DAD} sits alone in his parked old car, looking down quietly, a street lamp glowing through the rain-streaked windshield, empty parking lot."
+    },
+    {
+      "text": "Babalar gözyaşını bile senden saklar.\nBunu babana gönder; bu sefer yolcu eden sen ol.",
+      "prompt": "On a golden autumn evening at a bus station, {GROWN} on the left waves goodbye with a warm smile, while {OLDDAD} on the right waves back from the bus door, his eyes shining, falling leaves."
+    }
+  ],
+  "caption": "Baban hiç ağladı mı?\n\nBabalar ağlamayı arabaya saklar. 🤍\n\nBunu babana gönder; bu sefer yolcu eden sen ol.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#baba",
+    "#babam",
+    "#veda",
+    "#otogar"
+  ]
+}

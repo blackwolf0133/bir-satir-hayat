@@ -1,0 +1,41 @@
+{
+  "id": "052",
+  "slug": "en_sevdigi_yemek",
+  "title": "En sevdiği yemek",
+  "characters": {
+    "MOM": "a mother in her early forties with shoulder-length chestnut hair, wearing a mint green blouse and a white apron",
+    "BOY": "her son, a boy of about nine with messy black hair, wearing a blue striped sweater",
+    "OLDMOM": "the same mother, now in her mid sixties with shoulder-length grey hair, wearing a mint green blouse",
+    "SON": "a man of about thirty with messy black hair and a short beard, wearing a blue sweater and a white apron"
+  },
+  "scenes": [
+    {
+      "text": "Annenin en sevdiği yemeği bilmiyorsun;\nçünkü hep seninkini pişirdi.",
+      "prompt": "On a snowy evening, a small warm kitchen glowing through a frosted window, a pot steaming on the stove, {MOM} standing at the stove seen from the side."
+    },
+    {
+      "text": "Sen seviyorsun diye\nher hafta aynı tencere kaynadı.",
+      "prompt": "In a warm kitchen on a winter evening, {MOM} on the left stirs a big pot on the stove, while {BOY} on the right sits at the wooden table doing homework and grinning, steam rising, lamp light."
+    },
+    {
+      "text": "Ona sorsan,\n\"Ben her şeyi severim\" derdi.",
+      "prompt": "In the kitchen, {MOM} stands by the window drying a pot with a towel and laughing, snow falling outside, the dinner table set behind her."
+    },
+    {
+      "text": "Yıllar geçti;\nsen hâlâ sormadın, o hâlâ söylemedi.",
+      "prompt": "On a snowy evening, {OLDMOM} sits alone at her kitchen table near the window, a single small pot on the stove behind her, soft lamp light, thoughtful."
+    },
+    {
+      "text": "Bu hafta ona sor, o yemeği sen pişir.\nBunu annene gönder; menüyü o seçsin.",
+      "prompt": "On a snowy evening, {SON} on the left stirs a pot at the stove, and {OLDMOM} on the right sits at the kitchen table laughing happily, steam rising, warm lamp light, snow outside the window."
+    }
+  ],
+  "caption": "Onun en sevdiği ne?\n\nAnnen yıllardır senin sevdiklerini pişiriyor. 🤍\n\nBunu annene gönder; bu sefer menüyü o seçsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annemineli",
+    "#anneyemeği",
+    "#evlat"
+  ]
+}

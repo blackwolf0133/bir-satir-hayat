@@ -1,0 +1,39 @@
+{
+  "id": "059",
+  "slug": "ninenin_coraplari",
+  "title": "Ninenin çorapları",
+  "characters": {
+    "GRANNY": "a grandmother in her late seventies with white hair under a light blue headscarf and round glasses, wearing a brown knitted cardigan",
+    "YOUNG": "a young woman of about twenty-five with curly red-brown hair, wearing a cream sweater"
+  },
+  "scenes": [
+    {
+      "text": "Ninenin ördüğü çorapları hiç giymedin;\no hâlâ örüyor.",
+      "prompt": "On a snowy winter evening, {GRANNY} sits in an armchair beside a wood stove knitting, a basket of colorful yarn balls at her feet, snow falling outside the window."
+    },
+    {
+      "text": "Her kış bir çift daha;\nhep senin sevdiğin renklerden.",
+      "prompt": "In a cozy room on a winter evening, a wooden table with a neat stack of colorful knitted wool socks, a basket of yarn beside it, {GRANNY} smiling at them, lamp light."
+    },
+    {
+      "text": "Sen \"Kim giyer bunu\" deyip\nhepsini bir çekmeceye atarsın.",
+      "prompt": "In her bedroom on a winter day, {YOUNG} puts a pile of colorful knitted socks into a dresser drawer with a bored expression, snow outside the window."
+    },
+    {
+      "text": "O ise her aradığında sorar:\n\"Çoraplar ayağını ısıtıyor mu?\"",
+      "prompt": "On a snowy night, {GRANNY} sits by the window beside a lamp, a pair of finished knitted socks and a phone lying on the table, smiling hopefully."
+    },
+    {
+      "text": "Bu kış onları giy, ona ayaklarını göster.\nBunu ninesinin çoraplarını saklayan birine gönder.",
+      "prompt": "On a snowy winter morning, {YOUNG} on the left sits on a sofa wearing colorful knitted socks with her feet up, while {GRANNY} on the right laughs with delight, snow outside the window."
+    }
+  ],
+  "caption": "Çoraplar nerede?\n\nNinen her ilmeğe biraz da seni katıyor. 🤍\n\nBunu ninesinin çoraplarını saklayan birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#nine",
+    "#babaanne",
+    "#anneanne",
+    "#kış"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "058",
+  "slug": "ilk_okul_gunu",
+  "title": "İlk okul günü",
+  "characters": {
+    "MOM": "a mother in her early thirties with long black hair in a single braid, wearing a burgundy coat",
+    "GIRL": "her daughter, a little girl of about seven with a short black bob, wearing a yellow raincoat and a small backpack",
+    "OLDMOM": "the same mother, now in her late fifties with grey hair in a single braid, wearing a burgundy coat",
+    "WOMAN": "a young woman of about twenty-five with a short black bob, wearing a yellow coat"
+  },
+  "scenes": [
+    {
+      "text": "Okulun ilk günü sen ağlamadın.\nAnnen ağladı; sen arkana bakmadın.",
+      "prompt": "On an autumn morning in front of a school with falling leaves, {MOM} stands alone at the iron school gate, one hand on her chest, eyes shining with tears, smiling."
+    },
+    {
+      "text": "Sen koşa koşa içeri girdin,\no demir kapının önünde kaldı.",
+      "prompt": "On an autumn morning, {GIRL} runs happily toward a school building, seen from behind, while {MOM} stands at the iron gate on the right watching her go, golden leaves falling."
+    },
+    {
+      "text": "Sonra hep böyle oldu:\nhep giden sen, kalan o.",
+      "prompt": "On a rainy autumn evening at a small bus station, a bus drives away into the distance, and {OLDMOM} stands alone on the platform under an umbrella watching it go, street lamps glowing."
+    },
+    {
+      "text": "Her vedada biraz ağladı,\nama sana hep gülerek el salladı.",
+      "prompt": "On an autumn day with light rain, {OLDMOM} stands at the door of her small house smiling and waving goodbye, fallen leaves on the doorstep, warm light from inside."
+    },
+    {
+      "text": "Bu sefer giden değil, gelen sen ol.\nBunu annene gönder; bu hafta kapısını çal.",
+      "prompt": "On an autumn evening, {WOMAN} arrives at the garden gate of a small house on the left, while {OLDMOM} opens the front door on the right with an overjoyed face, warm light, falling leaves."
+    }
+  ],
+  "caption": "Hep giden sen misin?\n\nİlk okul gününden beri kapıda kalan hep annen oldu. 🤍\n\nBunu annene gönder; bu hafta kapısını sen çal.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annemözledim",
+    "#veda",
+    "#evlat"
+  ]
+}
