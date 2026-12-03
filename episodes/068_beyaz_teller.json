@@ -1,0 +1,41 @@
+{
+  "id": "068",
+  "slug": "beyaz_teller",
+  "title": "Beyaz teller",
+  "characters": {
+    "OLDMOM": "a mother in her early sixties with shoulder length dark brown hair, wearing a rose pink blouse",
+    "MOM": "a mother in her late thirties with shoulder length dark brown hair, wearing a rose pink blouse",
+    "GREYMOM": "the same mother in her early sixties, now with natural silver grey shoulder length hair, wearing a rose pink blouse",
+    "DAUGHTER": "a woman of about thirty with shoulder length dark brown hair, wearing a cream colored coat"
+  },
+  "scenes": [
+    {
+      "text": "Annen sen gelmeden önce\nsaçındaki beyazları boyar; üzülme diye.",
+      "prompt": "On a snowy winter morning, {OLDMOM} sits in front of a round mirror at a small dressing table with a towel over her shoulders, gently combing her hair, soft window light, snow outside."
+    },
+    {
+      "text": "Yorgunluğunu saklar,\nen güzel bluzunu giyip kapıda bekler.",
+      "prompt": "On a snowy winter day, {OLDMOM} stands at the open front door of a warm apartment, smiling and waiting, snowflakes drifting past the stairwell window."
+    },
+    {
+      "text": "Sen \"Hiç değişmemişsin anne\" dersin;\no buna en çok sevinir.",
+      "prompt": "In a warm living room on a snowy day, {DAUGHTER} on the left smiles at {OLDMOM} on the right, who laughs shyly, both sitting on a sofa, lamp light, snow at the window."
+    },
+    {
+      "text": "Oysa her beyaz telde\nsenin için uykusuz geçen bir gece var.",
+      "prompt": "Late on a snowy night, {MOM} sits awake in a chair beside a sleeping child's bed lit by a small lamp, snow falling quietly outside the window."
+    },
+    {
+      "text": "Bu sefer saklamasın; beyazlarını sen sev.\nBunu annene gönder; her hâliyle güzel olduğunu bilsin.",
+      "prompt": "On a snowy winter afternoon, {DAUGHTER} stands behind {GREYMOM}, who sits on a chair by the window, gently brushing her silver grey hair, both smiling, warm light."
+    }
+  ],
+  "caption": "Annen saklıyor mu?\n\nBeyazlarını sen üzülme diye gizliyor. 🤍\n\nBunu annene gönder; her hâliyle güzel olduğunu bilsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annemiçin",
+    "#zaman"
+  ]
+}

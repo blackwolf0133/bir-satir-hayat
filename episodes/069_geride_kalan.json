@@ -1,0 +1,40 @@
+{
+  "id": "069",
+  "slug": "geride_kalan",
+  "title": "Geride kalan",
+  "characters": {
+    "BRO": "a young man of about eighteen with short black hair, wearing an orange hoodie",
+    "SIS": "his little sister, a girl of about eleven with two black braids, wearing a light blue sweater",
+    "WOMAN": "a young woman of about twenty-five with a long black braid, wearing a light blue sweater"
+  },
+  "scenes": [
+    {
+      "text": "Evden ilk sen gittiğinde\nen çok kim yalnız kaldı? Kardeşin.",
+      "prompt": "On an autumn morning at the front door of a family house, {BRO} on the left walks away down the garden path carrying a suitcase, while {SIS} on the right stands in the doorway watching him go, golden leaves falling."
+    },
+    {
+      "text": "Bir gecede oda büyüdü,\nkarşıdaki yatak boş kaldı.",
+      "prompt": "On an autumn night, a children's bedroom with two beds, {SIS} lies awake in one bed while the other bed across the room is neatly made and empty, moonlight and a small lamp."
+    },
+    {
+      "text": "Gece konuşacak kimsesi yoktu;\nbunu sana hiç söylemedi.",
+      "prompt": "On an autumn evening, {SIS} sits alone on the window seat of the bedroom looking out at the rain and falling leaves, the empty bed behind her, warm lamp light."
+    },
+    {
+      "text": "Giden özler, evet;\nama geride kalan her gün özler.",
+      "prompt": "On an autumn evening, {WOMAN} sits by a window in a cozy room looking out at the falling leaves, a phone on the small table beside her, warm lamp light."
+    },
+    {
+      "text": "Bu akşam ona sen yaz: \"Seni özledim.\"\nBunu evde kalan kardeşine gönder.",
+      "prompt": "On an autumn evening, {WOMAN} smiles warmly at a phone glowing on the small table beside her, a cup of tea next to it, golden leaves outside the window, lamp light."
+    }
+  ],
+  "caption": "Kardeşin yalnız mı?\n\nSen gittin; o, odada senin sesini aradı. 🤍\n\nBunu evde kalan kardeşine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#kardeş",
+    "#kardeşim",
+    "#kardeşsevgisi",
+    "#özlem"
+  ]
+}

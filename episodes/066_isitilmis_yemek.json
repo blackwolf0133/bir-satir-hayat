@@ -1,0 +1,41 @@
+{
+  "id": "066",
+  "slug": "isitilmis_yemek",
+  "title": "Isıtılmış yemek",
+  "characters": {
+    "MOM": "a mother in her early forties with black wavy hair, wearing a burgundy sweater",
+    "TEEN": "her daughter, a girl of about fifteen with long black hair in a ponytail, wearing a grey hoodie",
+    "OLDMOM": "the same mother, now in her sixties with grey wavy hair, wearing a burgundy sweater",
+    "WOMAN": "a woman of about thirty with long black hair, wearing a grey coat"
+  },
+  "scenes": [
+    {
+      "text": "Annen sana en kızgın olduğu gece bile\nyemeğini ısıtıp masaya koydu.",
+      "prompt": "Late on a rainy night in a dim warm kitchen, {MOM} places a covered steaming plate on the wooden table, her face tired but gentle, rain on the dark window, small lamp light."
+    },
+    {
+      "text": "Sen kapıyı çarpıp odana kapanmıştın;\no mutfakta tek başına oturdu.",
+      "prompt": "On a rainy night, {MOM} sits alone at the kitchen table in warm lamp light, looking toward a closed bedroom door down the quiet hallway, rain on the window."
+    },
+    {
+      "text": "Kırgındı,\nama aç yatmana hiç dayanamadı.",
+      "prompt": "Late at night, {TEEN} in her hoodie opens her bedroom door a little and sees a covered plate waiting on the kitchen table under warm lamp light, rain on the window."
+    },
+    {
+      "text": "Şimdi telefonu kızgın kapatsan da\nertesi gün ilk sorusu \"Yedin mi?\" olur.",
+      "prompt": "On a rainy evening, {OLDMOM} sits by the window of her living room, a phone on the small table beside her, looking at it with a worried and loving face, warm lamp glow."
+    },
+    {
+      "text": "Kırgınlığı bekletme; bu akşam ilk sen ara.\nBunu annene gönder; aranızda soğuyan bir şey kalmasın.",
+      "prompt": "On a rainy evening, {WOMAN} stands at the window of her city apartment with a phone resting on the windowsill, smiling softly as she looks out at the rain and the warm street lamps."
+    }
+  ],
+  "caption": "Ona hâlâ kırgın mısın?\n\nO en kızgın gecesinde bile seni aç bırakmadı. 🤍\n\nBunu annene gönder; aranızda soğuyan bir şey kalmasın.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annesevgisi",
+    "#annekızı",
+    "#kırgınlık"
+  ]
+}

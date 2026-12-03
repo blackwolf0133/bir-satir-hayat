@@ -1,0 +1,39 @@
+{
+  "id": "064",
+  "slug": "bardagin",
+  "title": "Bardağın",
+  "characters": {
+    "OLDMOM": "a mother in her sixties with short grey hair in a soft bob, wearing a teal knitted cardigan",
+    "DAUGHTER": "a woman of about thirty with long brown hair, wearing a mustard yellow coat"
+  },
+  "scenes": [
+    {
+      "text": "Sen gittikten sonra annen\nsenin çay bardağını hemen yıkamaz.",
+      "prompt": "On a rainy autumn evening, a cozy living room with a small wooden table by the window where a single tulip shaped tea glass sits alone, and {OLDMOM} standing beside the table looking at it with a soft smile, warm lamp light."
+    },
+    {
+      "text": "Masada bir gün daha durur;\nsanki birazdan dönüp içeceksin.",
+      "prompt": "In a cozy living room on a rainy autumn evening, {OLDMOM} sits in an armchair across from an empty chair, the tea glass still on the small table between them, autumn leaves stuck on the wet window."
+    },
+    {
+      "text": "Oturduğun koltuğun yastığını\nbile düzeltmeye kıyamaz.",
+      "prompt": "On a quiet autumn evening, {OLDMOM} stands beside an empty sofa and gently smooths a dented cushion, rain streaking the window, warm lamp glow."
+    },
+    {
+      "text": "Ertesi gün yıkar onu\nve bir sonraki gelişini beklemeye başlar.",
+      "prompt": "In a warm small kitchen on a rainy autumn morning, {OLDMOM} stands at the sink rinsing a single tea glass, looking out of the window at falling leaves, soft grey light."
+    },
+    {
+      "text": "Bir dahakine bir gün fazla kal, bir bardak daha iç.\nBunu annene gönder; bardağın hep dolu kalsın.",
+      "prompt": "On a rainy autumn afternoon, {DAUGHTER} on the left sits at the small wooden table with two tea glasses on it, while {OLDMOM} on the right pours tea from a teapot, both smiling, warm lamp light."
+    }
+  ],
+  "caption": "Bardağın yıkandı mı?\n\nSen gidince o evde zaman biraz daha yavaş geçer. 🤍\n\nBunu annene gönder; bardağın hep dolu kalsın.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#anneözlemi",
+    "#gurbet"
+  ]
+}

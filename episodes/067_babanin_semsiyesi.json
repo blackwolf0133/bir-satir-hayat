@@ -1,0 +1,41 @@
+{
+  "id": "067",
+  "slug": "babanin_semsiyesi",
+  "title": "Babanın şemsiyesi",
+  "characters": {
+    "DAD": "a father in his late thirties with short brown hair and a mustache, wearing a beige trench coat",
+    "KID": "his son, a boy of about eight wearing a yellow raincoat and a blue backpack",
+    "OLDDAD": "the same father, now in his late sixties with grey hair and a grey mustache, wearing a beige trench coat",
+    "SON": "a man of about thirty with short brown hair, wearing a navy blue coat"
+  },
+  "scenes": [
+    {
+      "text": "Babanın şemsiyesi\nneden hep senin tarafına eğikti?",
+      "prompt": "On a rainy autumn morning street, {DAD} on the left walks holding a big dark green umbrella tilted far over {KID} on the right, fallen leaves on the wet pavement."
+    },
+    {
+      "text": "Okul yolunda yağmur yağdığında\nsen kupkuru kalırdın.",
+      "prompt": "On a rainy autumn morning, {KID} walks dry and happy under the tilted dark green umbrella toward a small school gate, {DAD} beside him, puddles and yellow leaves."
+    },
+    {
+      "text": "Eve varınca\nonun bir omzu hep sırılsıklam olurdu.",
+      "prompt": "In a warm entrance hall on a rainy autumn morning, {DAD} hangs a dark green umbrella on a wall hook, one shoulder of his beige trench coat soaked dark with rain, soft light."
+    },
+    {
+      "text": "Hiç söylemedi;\nsen de hiç sormadın.",
+      "prompt": "On a rainy autumn evening, {OLDDAD} walks slowly alone along a wet street under a dark green umbrella, golden street lamps, fallen leaves."
+    },
+    {
+      "text": "Bu kez şemsiyeyi sen tut, onun tarafına eğ.\nBunu babana gönder; omzu bir kez de kuru kalsın.",
+      "prompt": "On a rainy autumn evening street, {SON} on the left holds a dark green umbrella tilted over {OLDDAD} on the right, his own shoulder getting wet, both smiling, warm street lamps."
+    }
+  ],
+  "caption": "Omzu ıslak mıydı?\n\nBazı babalar sevgiyi yağmurda gösterir. 🤍\n\nBunu babana gönder; omzu bir kez de kuru kalsın.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#baba",
+    "#babam",
+    "#babasevgisi",
+    "#yağmur"
+  ]
+}

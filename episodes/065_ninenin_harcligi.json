@@ -1,0 +1,40 @@
+{
+  "id": "065",
+  "slug": "ninenin_harcligi",
+  "title": "Ninenin harçlığı",
+  "characters": {
+    "NAN": "a grandmother in her seventies with white hair under a lavender headscarf, wearing a dark green knitted vest",
+    "BOY": "a boy of about ten with messy brown hair, wearing a red jacket",
+    "MAN": "a young man of about twenty-five with messy brown hair, wearing a red jacket"
+  },
+  "scenes": [
+    {
+      "text": "Ninen kapıda cebine harçlık sıkıştırırken\nkendine ne kalıyordu, hiç düşündün mü?",
+      "prompt": "At the front door of an old village house at autumn sunset, {NAN} on the left slips a folded handkerchief into the jacket pocket of {BOY} on the right, who looks surprised, golden leaves on the doorstep."
+    },
+    {
+      "text": "Aylığından ayırır,\nbir mendilin arasına katlayıp saklardı.",
+      "prompt": "On an autumn evening in a small cozy room, {NAN} sits at a wooden table folding a white handkerchief neatly, an old tin box resting on the table, warm lamp light."
+    },
+    {
+      "text": "Sen \"Gerek yok nine\" dedikçe\no gülüp daha derine iterdi.",
+      "prompt": "At a garden gate at autumn sunset, {BOY} on the right laughs and shakes his head, while {NAN} on the left laughs too and pats his jacket pocket, golden leaves falling."
+    },
+    {
+      "text": "O para aslında\n\"Yine gel\" demenin en kolay yoluydu.",
+      "prompt": "At autumn sunset, {NAN} stands alone at the garden gate of her old house waving goodbye, a path covered with golden leaves leading away, soft warm light."
+    },
+    {
+      "text": "Bu hafta ona sen git; harçlığın vaktin olsun.\nBunu ninesinin harçlığını unutmayan birine gönder.",
+      "prompt": "At the door of an old village house at autumn sunset, {MAN} on the left arrives and sets a basket of oranges on the doorstep bench, while {NAN} on the right opens her arms with a joyful smile, golden leaves."
+    }
+  ],
+  "caption": "Ninen yine sıkıştırdı mı?\n\nO para hiçbir zaman sadece para değildi. 🤍\n\nBunu ninesinin harçlığını unutmayan birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#nine",
+    "#babaanne",
+    "#anneanne",
+    "#çocukluk"
+  ]
+}
