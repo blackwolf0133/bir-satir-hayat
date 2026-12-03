@@ -1,0 +1,88 @@
+# Nabız: paylaşım vakitlerini kendi kendine izleyen, kendini yenileyen zamanlayıcı.
+#
+# Neden var: GitHub'ın "schedule" tetikleyicisi bu depolarda saatlerce gecikiyor ya da hiç çalışmıyor,
+# Claude yedek alarmları da kullanım limitine takılabiliyor. Bu iş akışı dışarıdan hiçbir şeye bağlı değil:
+#   * ~5 saat 40 dk boyunca her 5 dakikada bir saat_kapisi.py kararına bakar,
+#   * paylaşım vakti geldiyse ve yapılmadıysa "Günlük paylaşım" iş akışını başlatır,
+#   * süre dolmadan kendi yeni örneğini başlatır (workflow_dispatch, GITHUB_TOKEN ile izinli),
+#   * zincir bir şekilde koparsa schedule ve Claude alarmları yeniden başlatır; çift örnek koruması vardır.
+# Depo herkese açık olduğu için Actions dakikası ücretsizdir. Paylaşım mantığına DOKUNMAZ: karar yine saat_kapisi.py'de.
+name: Nabız
+
+on:
+  schedule:
+    - cron: "11,41 * * * *"
+  workflow_dispatch:
+    inputs:
+      devral:
+        description: "Önceki örnekten devralma (çift örnek korumasını atla)"
+        type: boolean
+        default: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  nabiz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Tek örnek koruması
+        id: koruma
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DEVRAL: ${{ inputs.devral }}
+        run: |
+          if [ "$DEVRAL" != "true" ]; then
+            diger=$(gh api "repos/${{ github.repository }}/actions/workflows/nabiz.yml/runs?status=in_progress&per_page=20" \
+              --jq "[.workflow_runs[] | select(.id != ${{ github.run_id }})] | length")
+            if [ "${diger:-0}" -gt 0 ]; then
+              echo "Başka bir Nabız çalışıyor, bu örnek kapanıyor."
+              echo "atla=1" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+          fi
+          echo "atla=0" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v4
+        if: steps.koruma.outputs.atla != '1'
+        with:
+          ref: main
+
+      - name: Vakit bekçisi
+        if: steps.koruma.outputs.atla != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          SURE=20400          # 5 saat 40 dk
+          ARA=300             # 5 dk
+          while [ "$SECONDS" -lt "$SURE" ]; do
+            git fetch -q --depth 1 origin main && git checkout -q FETCH_HEAD -- state/posted.json saat_kapisi.py kanal/slotlar.txt || echo "uyarı: güncel durum alınamadı"
+            sonuc=$(python3 -c "import saat_kapisi as s; g,sl,n=s.karar(); print(('1' if g else '0')+'|'+n)" 2>&1 | tail -1)
+            echo "$(date -u +%H:%M:%S)Z  $sonuc"
+            if [ "${sonuc%%|*}" = "1" ]; then
+              if gh workflow run gunluk-paylasim.yml --ref main; then
+                echo "Günlük paylaşım başlatıldı."
+                sleep 600     # paylaşımın bitmesini bekle, tekrar tekrar başlatma
+                continue
+              else
+                echo "uyarı: Günlük paylaşım başlatılamadı, 1 dk sonra yeniden denenecek."
+                sleep 60
+                continue
+              fi
+            fi
+            sleep "$ARA"
+          done
+
+      - name: Yeni örneği başlat (devir)
+        if: steps.koruma.outputs.atla != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3; do
+            gh workflow run nabiz.yml --ref main -f devral=true && exit 0
+            sleep 20
+          done
+          echo "Devir başarısız; schedule ve Claude alarmları zinciri yeniden başlatır."
+          exit 1
