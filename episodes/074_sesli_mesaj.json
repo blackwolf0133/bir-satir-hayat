@@ -1,0 +1,39 @@
+{
+  "id": "074",
+  "slug": "sesli_mesaj",
+  "title": "Sesli mesaj",
+  "characters": {
+    "OLDMOM": "a mother in her sixties with short grey curly hair and round glasses, wearing a lilac knitted cardigan",
+    "MAN": "a man of about thirty-five with short dark hair, wearing a navy blue coat and a grey scarf"
+  },
+  "scenes": [
+    {
+      "text": "Annenin sesli mesajlarını\niki kat hızda dinliyorsun, değil mi?",
+      "prompt": "On a snowy winter evening, {MAN} walks fast along a busy city sidewalk wearing earphones, glowing shop windows and street lamps, snowflakes falling."
+    },
+    {
+      "text": "O ise yavaş konuşur;\n\"Yedin mi?\" diye iki kez sorar.",
+      "prompt": "In a warm small kitchen on a winter evening, {OLDMOM} sits at the table speaking gently toward a phone lying on the table, a pot steaming on the stove, snow outside the window."
+    },
+    {
+      "text": "O bir dakikalık mesajı\nbelki on kez baştan kaydetti.",
+      "prompt": "In the kitchen at night, {OLDMOM} sits at the table and pauses thoughtfully, looking at the phone lying in front of her, warm lamp light, snow on the window."
+    },
+    {
+      "text": "Bir gün o sesi\nyavaşlatmak isteyeceksin.",
+      "prompt": "On a snowy winter night, {MAN} stands still under a glowing street lamp with his eyes closed, wearing earphones, listening, snowflakes falling softly around him."
+    },
+    {
+      "text": "Bu akşam onu normal hızda dinle.\nBunu annene gönder, ona sen de sesli yaz.",
+      "prompt": "On a winter night, {MAN} sits in an armchair by a window in his apartment, wearing earphones, smiling with his eyes closed, warm lamp light, snow falling outside."
+    }
+  ],
+  "caption": "Hızlandırıyor musun?\n\nO sesi bir gün yavaşlatmak isteyeceksin. 🤍\n\nBunu annene gönder; bu akşam ona bir sesli mesaj da sen at.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annesesi",
+    "#özlem"
+  ]
+}

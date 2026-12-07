@@ -1,0 +1,39 @@
+{
+  "id": "076",
+  "slug": "annenin_dilegi",
+  "title": "Annenin dileği",
+  "characters": {
+    "OLDMOM": "a mother in her sixties with grey hair in a low bun, wearing a forest green knitted shawl over a cream sweater",
+    "DAUGHTER": "a woman of about thirty with dark wavy hair, wearing a burgundy sweater"
+  },
+  "scenes": [
+    {
+      "text": "Annen hiç kendisi için bir şey diledi mi?\nHatırlamıyorsun.",
+      "prompt": "On a winter evening, {OLDMOM} sits alone by the window of a cozy living room, watching the snow fall, a warm lamp glowing beside her."
+    },
+    {
+      "text": "Her yıl aynı cümleyi kurdu:\n\"Siz iyi olun, yeter.\"",
+      "prompt": "On a winter night, {OLDMOM} sits at the head of a long dinner table set with dishes and candles, smiling warmly toward the empty chairs, snow outside the window."
+    },
+    {
+      "text": "Yıllar geçti;\nonun dilekleri hep senin adınla doldu.",
+      "prompt": "On a snowy night, {OLDMOM} stands at an open window looking up at the falling snow with a gentle hopeful smile, warm lamp light behind her."
+    },
+    {
+      "text": "Bu yıl ona sen sor:\n\"Sen ne istiyorsun anne?\"",
+      "prompt": "In a cozy living room on a winter evening, {DAUGHTER} on the left sits beside {OLDMOM} on the right on a sofa, turning toward her with a gentle curious look, the mother surprised and touched, lamp light."
+    },
+    {
+      "text": "Belki ilk kez cevap verir.\nBunu annene gönder; bu yıl dileği onun olsun.",
+      "prompt": "On the sofa in the warm living room, {OLDMOM} on the right laughs softly with shining eyes while {DAUGHTER} on the left listens with a smile, snow falling outside the window, lamp light."
+    }
+  ],
+  "caption": "Onun dileği ne?\n\nAnnen yıllardır kendi dileğini sana harcadı. 🤍\n\nBunu annene gönder; bu yıl dileği onun olsun.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#yeniyıl",
+    "#annesevgisi"
+  ]
+}

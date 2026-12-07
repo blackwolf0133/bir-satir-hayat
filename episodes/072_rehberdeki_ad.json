@@ -1,0 +1,40 @@
+{
+  "id": "072",
+  "slug": "rehberdeki_ad",
+  "title": "Rehberdeki adın",
+  "characters": {
+    "MOM": "a mother in her fifties with shoulder-length dark hair streaked with grey, wearing a teal knitted sweater",
+    "GIRL": "a little girl of about five with curly brown hair, wearing a red raincoat",
+    "WOMAN": "a young woman of about twenty-eight with curly brown hair, wearing a red sweater"
+  },
+  "scenes": [
+    {
+      "text": "Annenin telefonunda senin adın\nnasıl kayıtlı, biliyor musun?",
+      "prompt": "On a rainy winter evening, {MOM} sits at a small table by the window, a phone lying on the table in front of her, looking at it with a tender smile, warm lamp light, raindrops on the glass."
+    },
+    {
+      "text": "Herkes seni adınla kaydetti;\no, çocukken sana dediği şeyle.",
+      "prompt": "In a garden on a rainy day, {GIRL} jumps into a puddle laughing, splashes flying, bare trees and a small house with a warm window behind her."
+    },
+    {
+      "text": "\"Kuzum\" yazar,\nyanına da bir kalp koyar.",
+      "prompt": "On a rainy evening, {MOM} sits on a sofa under a warm lamp and smiles at a phone glowing softly on the small table beside her, rain on the window."
+    },
+    {
+      "text": "Sen onu kısaca \"Anne\" diye kaydettin;\nhiç düşünmeden.",
+      "prompt": "In a small city apartment on a rainy night, {WOMAN} sits at a desk with an open laptop, a phone lying beside it, looking out the window thoughtfully, city lights blurred by rain."
+    },
+    {
+      "text": "Bugün onun adının yanına bir kalp koy.\nBunu annene gönder.",
+      "prompt": "On a rainy night, {WOMAN} at her desk smiles warmly down at the phone glowing on the desk, warm lamp light, raindrops on the window."
+    }
+  ],
+  "caption": "Onu nasıl kaydettin?\n\nO seni yıllardır kalbiyle kaydediyor. 🤍\n\nBunu annene gönder; adının yanına bir kalp koyduğunu bilsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#kuzum",
+    "#annesevgisi"
+  ]
+}

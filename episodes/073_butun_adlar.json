@@ -1,0 +1,40 @@
+{
+  "id": "073",
+  "slug": "butun_adlar",
+  "title": "Bütün adlar",
+  "characters": {
+    "GRANDMA": "a grandmother in her late seventies with white hair under a light blue headscarf, wearing a brown knitted vest over a long floral dress",
+    "BOY": "a boy of about ten with short black hair, wearing a green sweater and a red wool hat",
+    "MAN": "a young man of about twenty-five with short black hair, wearing a green coat and a red wool hat"
+  },
+  "scenes": [
+    {
+      "text": "Ninen seni çağırırken\nönce bütün torunlarının adını sayar.",
+      "prompt": "On a snowy winter afternoon, {GRANDMA} stands at the open door of a small village house, calling out toward the garden with a big smile, snowflakes falling."
+    },
+    {
+      "text": "Ayşe, Mehmet, Elif...\nsonunda doğru adı bulur; gülersin.",
+      "prompt": "In a snowy village garden, {BOY} stands beside a half-built snowman and turns toward the house laughing, snowflakes falling, bare trees around."
+    },
+    {
+      "text": "Adları karıştırır;\nçünkü hepsi aynı yerde durur: kalbinde.",
+      "prompt": "In a warm village living room by a wood stove, {GRANDMA} sits in her armchair knitting, a row of framed family photos on the wall behind her, soft lamp light."
+    },
+    {
+      "text": "Her yıl biraz daha karıştırıyor;\nsen her yıl biraz daha az gidiyorsun.",
+      "prompt": "On a winter evening, {GRANDMA} sits alone by the window of the village house, looking out at the empty snowy garden path, a warm lamp beside her."
+    },
+    {
+      "text": "Bu kış git; hangi adla çağırırsa koş.\nBunu ninesini çok seven birine gönder.",
+      "prompt": "On a snowy winter afternoon, {MAN} walks up the garden path toward the village house while {GRANDMA} stands at the open door beaming with joy, warm light from inside, snowflakes falling."
+    }
+  ],
+  "caption": "Ninen seni bekliyor.\n\nAdını karıştırsa da seni hiç karıştırmaz. 🤍\n\nBunu ninesinin sesini özleyen birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#nine",
+    "#babaanne",
+    "#anneanne",
+    "#torun"
+  ]
+}

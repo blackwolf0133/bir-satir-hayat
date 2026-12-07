@@ -1,0 +1,40 @@
+{
+  "id": "071",
+  "slug": "anneni_vereyim",
+  "title": "Anneni vereyim",
+  "characters": {
+    "FATHER": "a father in his sixties with grey hair and a grey mustache, wearing a dark blue wool vest over a white shirt",
+    "MOTHER": "a mother in her sixties with grey hair in a bun, wearing a dark red cardigan",
+    "SON": "a man of about thirty with short brown hair and a short beard, wearing a grey sweater"
+  },
+  "scenes": [
+    {
+      "text": "Baban seni arayınca\nneden hep \"Anneni vereyim\" der?",
+      "prompt": "On a snowy winter evening, a small family house with one warm glowing window, and {FATHER} sitting in an armchair inside by the lamp, a phone lying on the side table next to him."
+    },
+    {
+      "text": "Çünkü ne diyeceğini bilmez;\nsadece sesini duymak için arar.",
+      "prompt": "In a warm living room on a winter evening, {FATHER} sits in his armchair with a phone at his ear, a shy little smile under his mustache, lamp light, snow outside the window."
+    },
+    {
+      "text": "Telefonu annene uzatır\nama yanından hiç kalkmaz.",
+      "prompt": "On a sofa in a cozy living room, {FATHER} on the left passes a phone to {MOTHER} on the right, and stays seated close beside her, listening carefully, warm lamp light, snow outside."
+    },
+    {
+      "text": "Sen kapatınca ilk o sorar:\n\"Ne dedi, iyi mi?\"",
+      "prompt": "In the living room, {MOTHER} on the right puts the phone down on the coffee table, while {FATHER} on the left leans toward her with an eager, worried look, lamp light, snow falling outside."
+    },
+    {
+      "text": "Bu sefer \"Seninle konuşacağım baba\" de.\nBunu babana gönder.",
+      "prompt": "In a small city apartment at night, {SON} stands by the window talking on the phone with a warm smile, snow falling past the glowing street lamps outside."
+    }
+  ],
+  "caption": "Baban aradı mı?\n\nBazı babalar konuşmak için değil, sesini duymak için arar. 🤍\n\nBunu babana gönder; bu sefer telefonu annene vermesin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#baba",
+    "#babam",
+    "#babasevgisi",
+    "#özlem"
+  ]
+}

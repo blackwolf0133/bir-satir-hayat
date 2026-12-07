@@ -1,0 +1,40 @@
+{
+  "id": "070",
+  "slug": "gece_mesaisi",
+  "title": "Gece mesaisi",
+  "characters": {
+    "MOM": "a mother in her late thirties with dark brown hair in a loose bun, wearing a mustard yellow cardigan",
+    "KID": "a boy of about eight with messy brown hair, wearing blue striped pajamas",
+    "OLDMOM": "the same mother, now in her sixties with grey hair in a loose bun, wearing a mustard yellow cardigan"
+  },
+  "scenes": [
+    {
+      "text": "Evde herkes uyuyunca\nannenin ikinci mesaisi başlardı.",
+      "prompt": "On a winter night, a quiet kitchen lit by a single warm lamp, {MOM} stands at the stove stirring a big pot, snow falling outside the dark window."
+    },
+    {
+      "text": "Sen uyurken yemek pişti,\nönlüğün ütülendi, çantan toplandı.",
+      "prompt": "Late on a winter night in a cozy living room, {MOM} irons a small school shirt at an ironing board under a warm lamp, a packed school bag on the chair beside her, snow outside the window."
+    },
+    {
+      "text": "Sabah her şey hazırdı;\nsen hepsini kendiliğinden sandın.",
+      "prompt": "On a snowy winter morning in a bright kitchen, {KID} sits at the table looking out the window, a breakfast plate and an ironed school shirt on the chair beside him, while {MOM} stands tiredly at the counter with a soft smile."
+    },
+    {
+      "text": "O \"kendiliğinden\"in adı annendi;\nhâlâ da öyle.",
+      "prompt": "On a winter night, {OLDMOM} sits alone at the kitchen table folding laundry into a neat pile under a warm lamp, snow falling outside the window."
+    },
+    {
+      "text": "Bu akşam ona gece mesaisi için teşekkür et.\nBunu annene gönder.",
+      "prompt": "On a winter night, {OLDMOM} sits in an armchair beside a lamp and smiles warmly at a phone glowing softly on the small table beside her, snow on the window."
+    }
+  ],
+  "caption": "Kim hazırladı sanıyordun?\n\nSen uyurken ev kendiliğinden düzelmezdi; annen düzeltirdi. 🤍\n\nBunu annene gönder; gece mesaisine bir teşekkür borçlusun.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annesevgisi",
+    "#emek"
+  ]
+}

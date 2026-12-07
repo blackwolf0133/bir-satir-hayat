@@ -1,0 +1,41 @@
+{
+  "id": "075",
+  "slug": "ortak_endise",
+  "title": "Ortak endişe",
+  "characters": {
+    "SIS": "a woman of about thirty with long auburn hair, wearing a mustard yellow sweater",
+    "BRO": "a man of about thirty-three with short black hair and glasses, wearing a dark green sweater",
+    "GIRL": "a girl of about nine with auburn pigtails, wearing a mustard yellow sweater",
+    "BOY": "a boy of about twelve with short black hair and glasses, wearing a dark green sweater"
+  },
+  "scenes": [
+    {
+      "text": "Annenle babanın yaşlandığını\nkonuşabildiğin tek kişi kardeşin.",
+      "prompt": "On a winter night, {SIS} sits by the window in her apartment with a phone lying on the table beside her, looking out at the falling snow with a soft, worried face, warm lamp light."
+    },
+    {
+      "text": "Çocukken aynı sofrada\nson köfte için kavga ettiniz.",
+      "prompt": "In a warm family kitchen, {BOY} on the left and {GIRL} on the right sit at a dining table, both pointing at the single meatball left on a plate between them, pouting playfully."
+    },
+    {
+      "text": "Şimdi gece telefonda fısıldıyorsunuz:\n\"Babam biraz yoruldu.\"",
+      "prompt": "On a winter night, {BRO} stands by the window of his own apartment with a phone at his ear, a gentle worried expression, snow falling outside, lamp light."
+    },
+    {
+      "text": "Kavganız çoktan bitti;\nendişeniz ortak kaldı.",
+      "prompt": "On a snowy winter afternoon, {SIS} on the left and {BRO} on the right walk side by side up a garden path toward a small family house with a warm glowing window."
+    },
+    {
+      "text": "O evi seninle omuzlayacak tek kişi o.\nBunu kardeşine gönder.",
+      "prompt": "At dusk in front of the family house door, {SIS} and {BRO} stand side by side and she rests her head on his shoulder, snow falling, warm light from the window."
+    }
+  ],
+  "caption": "Kardeşinle konuştun mu?\n\nBüyüyünce kavgalar biter, kardeşlik başlar. 🤍\n\nBunu kardeşine gönder; bu hafta anneni babanı birlikte arayın.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#kardeş",
+    "#kardeşim",
+    "#aile",
+    "#annebaba"
+  ]
+}
