@@ -1,0 +1,41 @@
+{
+  "id": "077",
+  "slug": "herkese_anlatti",
+  "title": "Herkese anlattı",
+  "characters": {
+    "DAD": "a father in his late fifties with short grey-streaked hair and a thick grey moustache, wearing a navy blue wool sweater",
+    "NEIGHBOR": "an elderly neighbor man with white hair and a flat cap, wearing a brown tweed coat",
+    "BOY": "a boy of about ten with short black hair, wearing a mustard yellow sweater",
+    "SON": "a young man of about twenty-five with short black hair, wearing a mustard yellow jacket"
+  },
+  "scenes": [
+    {
+      "text": "Baban seni hiç sana övmedi;\nama herkese anlattı.",
+      "prompt": "On a snowy winter afternoon, {DAD} on the left stands at a wooden garden gate talking proudly with a big smile to {NEIGHBOR} on the right, snow-covered trees, soft grey light."
+    },
+    {
+      "text": "Karnen geldiğinde sadece\n\"Daha iyisini yaparsın\" derdi.",
+      "prompt": "In a warm kitchen on a winter evening, {DAD} sits at the table with a calm serious face beside {BOY}, a closed folder lying on the table between them, lamp light, snow outside the window."
+    },
+    {
+      "text": "Ama kahvede, komşuda, akrabada\nadın hep onun dilindeydi.",
+      "prompt": "In a cozy old tea house on a winter evening, {DAD} sits at a small wooden table leaning forward and talking happily with {NEIGHBOR}, steam rising from a teapot on the table, warm lamp light, snowy window."
+    },
+    {
+      "text": "Sen duymadın diye\ngurur duymadığını sandın.",
+      "prompt": "On a snowy evening, {SON} walks alone down a quiet street lined with bare trees, looking thoughtful, warm glowing street lamps, gentle snowfall."
+    },
+    {
+      "text": "Babalar övgüyü uzaktan söyler.\nBunu babana gönder; bu kez sen onu öv.",
+      "prompt": "In a warm living room on a winter evening, {SON} on the left sits beside {DAD} on the right on a sofa, the father smiling shyly with shining eyes as the son speaks to him, lamp light, snow falling outside the window."
+    }
+  ],
+  "caption": "Seni kime anlattı?\n\nBaban seni sana değil, herkese anlattı. 🤍\n\nBunu babana gönder; bu kez sen onu öv.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#baba",
+    "#babam",
+    "#babasevgisi",
+    "#aile"
+  ]
+}

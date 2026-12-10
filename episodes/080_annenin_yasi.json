@@ -1,0 +1,40 @@
+{
+  "id": "080",
+  "slug": "annenin_yasi",
+  "title": "Annenin yaşı",
+  "characters": {
+    "MOM": "a mother in her early forties with short dark hair, wearing a mustard yellow cardigan and a red scarf",
+    "OLDMOM": "the same mother, now in her late sixties with short silver hair, wearing a mustard yellow cardigan",
+    "DAUGHTER": "a woman of about thirty with long dark hair, wearing a dark green wool coat"
+  },
+  "scenes": [
+    {
+      "text": "Annenin kaç yaşında olduğunu\nhemen söyleyemedin, değil mi?",
+      "prompt": "On a quiet winter evening, {OLDMOM} sits alone by the window of a cozy living room, watching the snow fall in the garden, a warm lamp glowing beside her."
+    },
+    {
+      "text": "Çünkü aklında hâlâ\nseni okuldan alan o kadın var.",
+      "prompt": "On a snowy winter afternoon, {MOM} stands at a school gate waving cheerfully, snow falling on her red scarf, bare trees and soft golden light."
+    },
+    {
+      "text": "Ama yıllar sessizce geçti;\nsen bakmazken o yaşlandı.",
+      "prompt": "In a warm kitchen on a winter morning, {OLDMOM} waters small potted plants on the windowsill slowly, looking a little tired, snow outside the window, soft light."
+    },
+    {
+      "text": "Sen onu bir yaşta durdurdun;\nzaman durdurmadı.",
+      "prompt": "In a city apartment at dusk, {DAUGHTER} stands by the window looking thoughtfully at a framed family photo on a shelf, snow falling outside, a lamp glowing."
+    },
+    {
+      "text": "Bu yıl yaşını sen hatırla.\nBunu annene gönder; mumları bu kez sen yak.",
+      "prompt": "In a cozy living room on a winter evening, {DAUGHTER} on the left places a small cake with glowing candles on the table in front of {OLDMOM} on the right, who smiles with teary happy eyes, snow outside the window."
+    }
+  ],
+  "caption": "Annen kaç yaşında?\n\nAklında hep genç kaldı; zaman öyle kalmadı. 🤍\n\nBunu annene gönder; mumları bu kez sen yak.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#zaman",
+    "#annesevgisi"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "078",
+  "slug": "korkunun_sesi",
+  "title": "Korkunun sesi",
+  "characters": {
+    "MOM": "a mother in her mid forties with dark hair in a loose bun, wearing a rose pink knitted cardigan",
+    "TEEN": "a teenage girl of about sixteen with long brown hair, wearing a teal winter coat"
+  },
+  "scenes": [
+    {
+      "text": "Annen sana en çok bağırdığı gece,\naslında çok korkmuştu.",
+      "prompt": "Late on a snowy night, {MOM} stands alone in a dim hallway beside the front door, one hand pressed to her chest with a worried face, a small lamp glowing on a side table."
+    },
+    {
+      "text": "Telefonun kapalıydı,\ngece yarısı çoktan geçmişti.",
+      "prompt": "At midnight, {MOM} stands at a frosted window looking out anxiously at the empty snowy street, a round wall clock behind her, warm lamp light in the room."
+    },
+    {
+      "text": "Kapıyı açınca sana kızdı;\nsen sadece sesini duydun.",
+      "prompt": "At the open front door on a snowy night, {TEEN} on the left with snow on her coat looks down at her feet, while {MOM} on the right speaks to her with a stern, teary face, warm hallway light."
+    },
+    {
+      "text": "Titreyen ellerini görmedin;\nsabaha kadar uyuyamadığını da.",
+      "prompt": "In a dark bedroom at night, {MOM} sits awake on the edge of her bed, looking toward the window where pale moonlight shines on falling snow, a small lamp glowing softly."
+    },
+    {
+      "text": "Annelerin öfkesi, korkunun yüksek sesidir.\nBunu annene gönder; o geceler için \"Anladım\" yaz.",
+      "prompt": "On a bright winter morning in a cozy kitchen, {MOM} on the right gently places a breakfast plate on the table in front of {TEEN} on the left, both smiling softly, sunlight through a snowy window."
+    }
+  ],
+  "caption": "Kızgın mıydı, korkmuş mu?\n\nO gece bağırması, seni kaybetme korkusuydu. 🤍\n\nBunu annene gönder; o geceler için \"Anladım\" yaz.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annesevgisi",
+    "#anneyürekli"
+  ]
+}

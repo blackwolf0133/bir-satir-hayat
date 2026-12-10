@@ -1,0 +1,39 @@
+{
+  "id": "079",
+  "slug": "para_gitmesin",
+  "title": "Para gitmesin",
+  "characters": {
+    "GRANDMA": "an elderly grandmother in her late seventies with white hair under a light blue floral headscarf, wearing a brown knitted vest over a long dark skirt",
+    "GRANDSON": "a young man of about twenty-five with short brown hair, wearing a grey hoodie"
+  },
+  "scenes": [
+    {
+      "text": "Ninen telefonda hep \"Hadi kapat,\npara gitmesin\" der.",
+      "prompt": "On a snowy winter evening, {GRANDMA} sits in an armchair beside a wood stove in a small village house, an old telephone on the little table beside her, warm lamp light."
+    },
+    {
+      "text": "Oysa kapattıktan sonra\nuzun süre telefonun başından kalkmaz.",
+      "prompt": "In a small village house on a winter evening, {GRANDMA} sits quietly in her armchair gazing at the old telephone on the table beside her with a wistful smile, snow falling outside the window."
+    },
+    {
+      "text": "Sana yük olmamak için\nsözünü hep yarıda keser.",
+      "prompt": "In a small city apartment at night, {GRANDSON} sits at a desk by a window, a phone lying on the desk beside a cup, looking out at the falling snow with a soft smile."
+    },
+    {
+      "text": "Anlatmak istedikleri,\nsen kapattıktan sonra onda kalır.",
+      "prompt": "On a winter afternoon, {GRANDMA} stands at the window of her village house looking out at the snowy garden and an old apple tree, thoughtful and a little lonely."
+    },
+    {
+      "text": "Bu akşam sen kapatma; bırak anlatsın.\nBunu ninesini özleyen birine gönder.",
+      "prompt": "On a snowy evening by the wood stove, {GRANDMA} sits in her armchair laughing happily with the telephone receiver at her ear, eyes bright, warm lamp light, snow outside the window."
+    }
+  ],
+  "caption": "Ninen kapatmak istiyor mu?\n\n\"Para gitmesin\" der ama sesini duymak ister. 🤍\n\nBunu ninesini özleyen birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#nine",
+    "#anneanne",
+    "#babaanne",
+    "#özlem"
+  ]
+}

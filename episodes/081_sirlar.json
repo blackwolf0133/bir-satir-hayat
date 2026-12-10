@@ -1,0 +1,41 @@
+{
+  "id": "081",
+  "slug": "sirlar",
+  "title": "Sırlar",
+  "characters": {
+    "GIRL": "a girl of about twelve with two dark braids, wearing a red knitted sweater",
+    "BOY": "a boy of about eight with messy brown hair, wearing a blue striped sweater",
+    "SIS": "a woman of about thirty-five with dark hair in a single braid, wearing a red wool coat",
+    "BRO": "a man of about thirty with messy brown hair, wearing a blue wool coat"
+  },
+  "scenes": [
+    {
+      "text": "Çocukken bütün sırlarını kardeşin bildi;\nşimdi hiçbirini bilmiyor.",
+      "prompt": "On a snowy evening, {SIS} sits alone on a park bench under a bare tree, looking at the snow with a thoughtful face, warm street lamps glowing."
+    },
+    {
+      "text": "Kırdığın vazoyu, ilk aşkını,\nkorktuğun geceyi ona fısıldadın.",
+      "prompt": "On a winter night in a children's bedroom, {GIRL} on the left whispers into the ear of {BOY} on the right inside a blanket fort, a small lamp glowing inside the fort."
+    },
+    {
+      "text": "O hiçbirini söylemedi;\nannene bile.",
+      "prompt": "In a warm kitchen on a winter evening, {BOY} on the right sits at the table holding a finger to his lips with a cheeky smile, while {GIRL} on the left grins at him, lamp light."
+    },
+    {
+      "text": "Sonra şehirler, işler girdi araya;\nsırlar başkalarına gitti.",
+      "prompt": "In a big city on a snowy evening, {BRO} stands alone on a tall apartment balcony looking at the glowing city lights, snow falling softly."
+    },
+    {
+      "text": "Ona bir sır daha ver; hâlâ saklar.\nBunu kardeşine gönder.",
+      "prompt": "On a snowy park bench at dusk, {SIS} on the left leans over and whispers to {BRO} on the right, who laughs warmly, bare trees, glowing street lamps."
+    }
+  ],
+  "caption": "Sırrını kim bilir?\n\nÇocukluğunun bütün sırlarını saklayan biri var. 🤍\n\nBunu kardeşine gönder; ona bir sır daha ver.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#kardeş",
+    "#kardeşim",
+    "#çocukluk",
+    "#aile"
+  ]
+}

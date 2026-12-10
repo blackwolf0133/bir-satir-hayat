@@ -1,0 +1,40 @@
+{
+  "id": "082",
+  "slug": "cumleleri_sende",
+  "title": "Cümleleri sende",
+  "characters": {
+    "WOMAN": "a woman of about thirty-five with shoulder-length chestnut hair, wearing a lavender sweater",
+    "CHILD": "a little girl of about six with short curly hair, wearing a yellow pajama",
+    "OLDMOM": "an older mother in her late sixties with grey hair in a low bun, wearing a lavender knitted cardigan"
+  },
+  "scenes": [
+    {
+      "text": "Bir gün annenin sesini\nkendi ağzından duyacaksın.",
+      "prompt": "On a winter evening, {WOMAN} stands still in a warm kitchen with a surprised, thoughtful face, snow falling outside the window, a lamp glowing above the table."
+    },
+    {
+      "text": "Çocuğuna \"Bir lokma daha\" derken\nbirden duracaksın.",
+      "prompt": "In a cozy kitchen on a winter evening, {WOMAN} on the right sets a bowl of soup on the table in front of {CHILD} on the left, then pauses with a soft surprised smile, lamp light."
+    },
+    {
+      "text": "Çünkü o cümleyi tanıyorsun;\nyıllarca ona itiraz ettin.",
+      "prompt": "In another small kitchen far away on a snowy evening, {OLDMOM} sets two plates on a wooden table by the window, a warm lamp glowing, snow on the windowsill."
+    },
+    {
+      "text": "Annen sende konuşmaya devam ediyor;\nsen fark etmesen de.",
+      "prompt": "At night, {WOMAN} sits by the window of a cozy living room looking out at the falling snow with a gentle, nostalgic smile, a warm lamp glowing beside her."
+    },
+    {
+      "text": "Bu akşam ara; o cümleyi asıl sahibinden duy.\nBunu annene gönder; cümleleri sende yaşıyor.",
+      "prompt": "On a snowy evening, {OLDMOM} sits in an armchair beside a lamp, smiling warmly and talking with the phone held to her ear, snow falling outside the window."
+    }
+  ],
+  "caption": "Kimin sesiyle konuşuyorsun?\n\nAnnenin cümleleri bir gün senin ağzından çıkar. 🤍\n\nBunu annene gönder; cümleleri sende yaşıyor.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annesevgisi",
+    "#özlem"
+  ]
+}
