@@ -1,0 +1,41 @@
+{
+  "id": "088",
+  "slug": "mum_isigi",
+  "title": "Mum ışığı",
+  "characters": {
+    "BIG": "an older brother of about eleven with short dark hair, wearing a navy blue pajama",
+    "LITTLE": "a little sister of about five with curly light brown hair, wearing a pink pajama",
+    "MAN": "a man of about thirty with short dark hair and light stubble, wearing a navy blue sweater",
+    "WOMAN": "a woman of about twenty-four with curly light brown hair, wearing a pink knitted cardigan"
+  },
+  "scenes": [
+    {
+      "text": "Elektriklerin kesildiği o gece\naslında sen de çok korkuyordun.",
+      "prompt": "On a stormy rainy night during a power cut, a dark children's bedroom lit only by a single candle on a small table, {BIG} sits on the bed with a nervous face, rain streaming down the window."
+    },
+    {
+      "text": "Ama kardeşin sana sokulunca\nbirden en cesur kişi sen oldun.",
+      "prompt": "On a rainy night in a dark children's bedroom, a candle glows on a small table, {LITTLE} snuggles close to {BIG} on the bed under a blanket, and he straightens up with a brave little smile."
+    },
+    {
+      "text": "Duvara kuş gölgeleri yaptın,\nmasallar uydurdun, sesini hiç titretmedin.",
+      "prompt": "In the candlelit children's bedroom on a rainy night, a large bird-shaped shadow flies across the wall, {BIG} tells a story with lively gestures while {LITTLE} laughs under the blanket."
+    },
+    {
+      "text": "O uyudu; sen sabaha kadar\nmumun yanında bekledin.",
+      "prompt": "Late on a rainy night, {LITTLE} sleeps peacefully under a blanket while {BIG} sits awake beside her, watching the small candle flame on the table, soft rain on the window."
+    },
+    {
+      "text": "Cesaret bazen, kardeşin uyusun diye korkmamaktır.\nBunu o gece yanında uyuyan kardeşine gönder.",
+      "prompt": "On a rainy evening, grown-up siblings {MAN} on the left and {WOMAN} on the right sit on a sofa laughing together, a lit candle on the coffee table, warm lamp light, rain on the window."
+    }
+  ],
+  "caption": "O gece korkmuş muydun?\n\nKardeşin uyusun diye korkunu kimseye göstermedin. 🤍\n\nBunu o gece yanında uyuyan kardeşine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#kardeş",
+    "#abi",
+    "#abla",
+    "#çocukluk"
+  ]
+}

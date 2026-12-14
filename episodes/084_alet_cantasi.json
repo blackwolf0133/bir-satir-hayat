@@ -1,0 +1,41 @@
+{
+  "id": "084",
+  "slug": "alet_cantasi",
+  "title": "Babanın alet çantası",
+  "characters": {
+    "DAD": "a father in his mid forties with short black hair and a thick black mustache, wearing a blue checkered flannel shirt",
+    "GIRL": "a little girl of about seven with two braids, wearing a green dress",
+    "OLDDAD": "the same father, now in his seventies with white hair and a white mustache, wearing a blue checkered flannel shirt",
+    "WOMAN": "a woman of about thirty-five with long dark hair in a single braid, wearing a green sweater"
+  },
+  "scenes": [
+    {
+      "text": "Baban senin evine gelince\nneden hep bozuk bir şey arar?",
+      "prompt": "On a snowy winter evening, {OLDDAD} stands in the middle of a modern apartment living room, looking around carefully at the shelves and the lamp with curious eyes, snow falling outside the window."
+    },
+    {
+      "text": "Çocukken her kırık oyuncağını\nmasaya koyar, onun yüzüne bakardın.",
+      "prompt": "In a warm kitchen on a winter evening, {DAD} sits at the wooden table fixing a broken wooden toy horse lying on the table, while {GIRL} stands on the right watching him hopefully, lamp light."
+    },
+    {
+      "text": "O tamir ettikçe sen,\nbabanın her şeyi düzeltebildiğine inandın.",
+      "prompt": "In a snowy garden on a winter afternoon, {GIRL} happily pulls a wooden toy horse on a string through the snow, while {DAD} watches from the doorway of the house with a proud smile."
+    },
+    {
+      "text": "Şimdi kendi işini kendin görüyorsun;\no da sana nasıl yarayacağını arıyor.",
+      "prompt": "In a modern apartment kitchen on a winter evening, {OLDDAD} kneels beside an open sink cabinet with a red toolbox on the floor next to him, looking under the sink with great focus, snow outside the window."
+    },
+    {
+      "text": "Bir dahakine bir şeyi bilerek ona bırak.\nBunu babana gönder; evin ustası hâlâ o.",
+      "prompt": "In the apartment kitchen on a snowy evening, {WOMAN} on the left sets two cups of tea on the table while {OLDDAD} on the right closes the red toolbox with a proud smile, warm lamp light."
+    }
+  ],
+  "caption": "Babana iş bırak.\n\nO tamir ederken, sana hâlâ gerekli olduğunu hissediyor. 🤍\n\nBunu babana gönder; evin ustası hâlâ o.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#baba",
+    "#babam",
+    "#babasevgisi",
+    "#aile"
+  ]
+}

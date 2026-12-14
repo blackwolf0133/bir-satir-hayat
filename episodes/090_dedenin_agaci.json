@@ -1,0 +1,41 @@
+{
+  "id": "090",
+  "slug": "dedenin_agaci",
+  "title": "Dedenin ağacı",
+  "characters": {
+    "GRANDPA": "a grandfather in his sixties with short grey hair and a grey mustache, wearing a flat cap and a brown wool vest",
+    "BOY": "a boy of about six with short light brown hair, wearing blue overalls",
+    "OLDGRANDPA": "the same grandfather, now in his eighties with white hair and a white mustache, wearing a flat cap and a brown wool vest",
+    "MAN": "a young man of about twenty-five with light brown hair, wearing a blue denim jacket"
+  },
+  "scenes": [
+    {
+      "text": "Dedenin bahçesindeki o elma ağacı\naslında senin yaşında.",
+      "prompt": "In an autumn garden beside a small stone house, a tall apple tree with red apples stands in golden afternoon light, autumn leaves drifting down, a wooden bench beneath it."
+    },
+    {
+      "text": "Doğduğun gün onu kimseye söylemeden dikti;\nher güz boyunu ona göre ölçtü.",
+      "prompt": "In an autumn garden, {GRANDPA} smiles proudly as {BOY} stands with his back straight against the trunk of a young apple tree, comparing his height to it, falling leaves."
+    },
+    {
+      "text": "Sen büyüdün, şehre gittin;\nağaç da meyve vermeye başladı.",
+      "prompt": "On an autumn afternoon, the small stone house and its garden seen from the road, the apple tree now tall and full of red apples, golden light, leaves falling on the empty path."
+    },
+    {
+      "text": "Deden akşamları o ağacın altında oturup\nseni düşünüyor.",
+      "prompt": "On an autumn evening, {OLDGRANDPA} sits on a wooden bench under the tall apple tree, a red apple placed on the bench beside him, looking toward the garden gate with a calm smile."
+    },
+    {
+      "text": "Bu hafta git; o ağacın altında yan yana oturun.\nBunu dedesinin bahçesini özleyen birine gönder.",
+      "prompt": "Under the tall apple tree at autumn sunset, {MAN} on the left sits on the wooden bench beside {OLDGRANDPA} on the right, both laughing, a red apple on the bench between them, falling leaves."
+    }
+  ],
+  "caption": "Ağacın senin yaşında.\n\nDeden seni, seninle birlikte büyüyen bir ağaçta sevmeye devam ediyor. 🤍\n\nBunu dedesinin bahçesini özleyen birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#dede",
+    "#dedem",
+    "#bahçe",
+    "#özlem"
+  ]
+}

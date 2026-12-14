@@ -1,0 +1,41 @@
+{
+  "id": "085",
+  "slug": "sac_orgusu",
+  "title": "Saç örgüsü",
+  "characters": {
+    "MOM": "a mother in her late thirties with long dark brown hair tied back, wearing a soft blue cardigan",
+    "GIRL": "a little girl of about seven with very long brown hair, wearing a white school blouse",
+    "OLDMOM": "the same mother, now in her early seventies with thin grey hair down to her shoulders, wearing a soft blue cardigan",
+    "WOMAN": "a woman of about forty with long brown hair in a single braid, wearing a rust orange sweater"
+  },
+  "scenes": [
+    {
+      "text": "Annen o sabahlar işe geç kalırdı;\nsenin saçın yüzünden.",
+      "prompt": "On a snowy winter morning, {MOM} stands by the front door already wearing her coat, glancing at a round clock on the wall with a hurried but gentle face, soft morning light."
+    },
+    {
+      "text": "Yine de örgünü hiç aceleye getirmedi;\nher tutamı tek tek ördü.",
+      "prompt": "By a frosty window on a winter morning, {MOM} stands behind {GIRL}, who sits on a stool, calmly braiding the girl's long hair, a hairbrush lying on the table, soft golden light."
+    },
+    {
+      "text": "Sen okulda en düzgün örgüyle oturdun;\no otobüse koştu.",
+      "prompt": "On a snowy winter morning, {MOM} runs along a snowy street toward a bus stop, her scarf flying behind her, street lamps still glowing in the blue dawn light."
+    },
+    {
+      "text": "Şimdi kolları eskisi gibi kalkmıyor;\nsaçını taramak bile zor geliyor.",
+      "prompt": "On a quiet winter afternoon, {OLDMOM} sits alone in an armchair by a frosty window, a hairbrush resting on the small table beside her, looking out at the falling snow."
+    },
+    {
+      "text": "Bu hafta git, onun saçını sen tara.\nBunu annene gönder; tarak bu sefer sende.",
+      "prompt": "In a warm living room on a snowy afternoon, {WOMAN} stands behind {OLDMOM}, who sits on a chair by the window, gently brushing her grey hair, both smiling softly, lamp light."
+    }
+  ],
+  "caption": "Saçını kim örerdi?\n\nO hiç acele etmedi; geç kalan hep o oldu. 🤍\n\nBunu annene gönder; tarak bu sefer sende.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annesevgisi",
+    "#çocukluk"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "083",
+  "slug": "unuttun_mu",
+  "title": "Bir şey unuttun mu?",
+  "characters": {
+    "MOM": "a mother in her early forties with dark wavy hair in a ponytail, wearing a mustard yellow cardigan",
+    "BOY": "a schoolboy of about eight with messy brown hair, wearing a red raincoat and a small backpack",
+    "OLDMOM": "the same mother, now in her late sixties with grey wavy hair in a low bun, wearing a mustard yellow cardigan",
+    "MAN": "a man of about thirty-five with short brown hair and a short beard, wearing a navy blue coat"
+  },
+  "scenes": [
+    {
+      "text": "Annen kapıda hâlâ \"Bir şey unuttun mu?\" diye sorar.\nNeden, biliyor musun?",
+      "prompt": "On a rainy autumn evening, {OLDMOM} stands at the open front door of a small house with warm light behind her, looking out with a gentle worried face, wet autumn leaves on the steps."
+    },
+    {
+      "text": "Çocukken beslenmeni, atkını, ödevini\nhep kapıda o yakalardı.",
+      "prompt": "On a rainy autumn morning, {MOM} hurries out of the front door of a small house holding out a red scarf toward {BOY}, who is walking down the garden path, autumn leaves falling."
+    },
+    {
+      "text": "Şimdi hiçbir şey unutmuyorsun;\nçantan hazır, aklın yolda.",
+      "prompt": "On a rainy autumn evening, {MAN} walks quickly down the garden path of a small house with a travel bag on his shoulder, looking ahead toward the street, warm porch light behind him."
+    },
+    {
+      "text": "Ama o yine sorar;\nçünkü seni bir dakika daha kapıda tutmak ister.",
+      "prompt": "At the doorway of a small house on a rainy autumn evening, {OLDMOM} stands under the porch light with a soft hopeful smile, waving gently, wet leaves on the steps."
+    },
+    {
+      "text": "Bu sefer cevabın hazır olsun: \"Sana sarılmayı unuttum.\"\nBunu annene yolla; bir dahaki vedada ilk sarılan sen ol.",
+      "prompt": "At the doorway of a small house on a rainy autumn evening, {MAN} on the left turns back and warmly hugs {OLDMOM} on the right, warm light from the open door, wet leaves on the steps."
+    }
+  ],
+  "caption": "Kapıda ne unuttun?\n\nAnnenin o sorusu, seni biraz daha tutmanın yolu. 🤍\n\nBunu annene yolla; bir dahaki vedada ilk sarılan sen ol.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annesevgisi",
+    "#veda"
+  ]
+}

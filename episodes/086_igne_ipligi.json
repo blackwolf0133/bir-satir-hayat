@@ -1,0 +1,40 @@
+{
+  "id": "086",
+  "slug": "igne_ipligi",
+  "title": "İğne ipliği",
+  "characters": {
+    "NINE": "a grandmother in her seventies with white hair under a flowered headscarf, wearing round glasses and a burgundy knitted vest",
+    "BOY": "a boy of about nine with short dark hair, wearing a yellow sweater",
+    "MAN": "a young man of about twenty-five with short dark hair, wearing a mustard yellow jacket"
+  },
+  "scenes": [
+    {
+      "text": "Ninen iğneye ipliği neden\nhep sana geçirtirdi, hiç düşündün mü?",
+      "prompt": "On an autumn afternoon, {NINE} sits on an old sofa by a sunny window with a wicker sewing basket on the small table beside her, smiling as she looks toward the door, falling leaves outside."
+    },
+    {
+      "text": "\"Gözlerim görmüyor\" derdi;\nsen de gururla yanına otururdun.",
+      "prompt": "On an autumn afternoon by a sunny window, {NINE} sits on the sofa on the left and {BOY} sits beside her on the right, proudly leaning toward the wicker sewing basket on the table, falling leaves outside."
+    },
+    {
+      "text": "Sonra saatlerce o dikti, sen dinledin;\nçaylar soğudu.",
+      "prompt": "On an autumn evening, {NINE} sews a patch on a small jacket in her lap while telling a story, {BOY} sits beside her listening with wide eyes, two glasses of tea on the table, warm lamp light."
+    },
+    {
+      "text": "Belki gözleri görüyordu;\nyanında bir çocuk daha kalsın istiyordu.",
+      "prompt": "On an autumn evening, {NINE} sits alone on the sofa and smiles knowingly to herself, the sewing basket on the table beside her, golden leaves blowing past the window, warm lamp light."
+    },
+    {
+      "text": "Bu hafta git; iğneyi o tutsun, ipliği sen geçir.\nBunu ninesinin yanında büyüyen birine gönder.",
+      "prompt": "In the same cozy room on an autumn evening, {MAN} on the right sits beside {NINE} on the left on the sofa, both laughing, the wicker sewing basket on the table between them, warm lamp light."
+    }
+  ],
+  "caption": "Ninen gerçekten görmüyor muydu?\n\nBazı ninelerin bahanesi, seni yanında tutmanın yoluydu. 🤍\n\nBunu ninesinin yanında büyüyen birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#nine",
+    "#babaanne",
+    "#anneanne",
+    "#çocukluk"
+  ]
+}

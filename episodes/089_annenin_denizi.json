@@ -1,0 +1,40 @@
+{
+  "id": "089",
+  "slug": "annenin_denizi",
+  "title": "Annenin denizi",
+  "characters": {
+    "MOM": "a mother in her mid forties with dark curly hair tied back, wearing a faded red dress",
+    "OLDMOM": "the same mother, now in her late sixties with grey curly hair, wearing a faded red dress and a beige shawl",
+    "DAUGHTER": "a woman of about thirty with straight black hair, wearing a white linen shirt"
+  },
+  "scenes": [
+    {
+      "text": "Annen yıllarca herkesi tatile yolladı;\nkendisi hiç gitmedi.",
+      "prompt": "On a summer morning, {MOM} stands alone at the gate of a small house with a garden and a fig tree, waving goodbye toward a car driving away down a dusty road."
+    },
+    {
+      "text": "Bavulları o hazırladı, yol yemeğini o sardı;\nkapıda o kaldı.",
+      "prompt": "On a summer morning in a small bedroom, {MOM} neatly folds clothes into an open suitcase lying on the bed, sunlight streaming through the window, a basket of food on the chair."
+    },
+    {
+      "text": "Sen denizden fotoğraf yolladın;\no pencerede kendi denizini hayal etti.",
+      "prompt": "On a summer evening, {MOM} stands at the kitchen window of the small house, looking out dreamily at the orange sunset sky above the rooftops, a pot on the stove behind her."
+    },
+    {
+      "text": "Şimdi \"Ben ne yapayım orada\" diyor;\naslında hâlâ çok istiyor.",
+      "prompt": "At summer sunset, {OLDMOM} sits on a garden bench under a fig tree, a small seashell lying on the bench beside her, looking at it with a quiet, longing smile."
+    },
+    {
+      "text": "Bu yaz bavulunu sen hazırla, onu denize sen götür.\nBunu annene gönder; bu tatil onun olsun.",
+      "prompt": "At a quiet beach at golden sunset, {OLDMOM} on the left stands barefoot at the edge of gentle waves, laughing, and {DAUGHTER} on the right smiles beside her, seagulls in the sky."
+    }
+  ],
+  "caption": "Annen denizi gördü mü?\n\nHerkesi yolcu etti; sıra hiç ona gelmedi. 🤍\n\nBunu annene gönder; bu tatil onun olsun.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#annesevgisi",
+    "#fedakârlık"
+  ]
+}

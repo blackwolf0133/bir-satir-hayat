@@ -1,0 +1,41 @@
+{
+  "id": "087",
+  "slug": "senin_kutun",
+  "title": "Senin kutun",
+  "characters": {
+    "MOM": "a mother in her early thirties with short dark hair, wearing a dusty pink cardigan and small pearl earrings",
+    "KID": "a toddler of about three with curly dark hair, wearing a striped shirt and tiny red shoes",
+    "OLDMOM": "the same mother, now in her late sixties with short silver hair, wearing a dusty pink cardigan and small pearl earrings",
+    "SON": "a man of about thirty with curly dark hair, wearing a grey hoodie"
+  },
+  "scenes": [
+    {
+      "text": "Annenin dolabında, senin bile\nunuttuğun bir kutu var.",
+      "prompt": "On a rainy autumn evening, a cozy bedroom with an old wooden wardrobe, its door slightly open, an old cardboard box visible on the top shelf, warm lamp light, rain on the window."
+    },
+    {
+      "text": "İçinde ilk ayakkabın, yamuk resimlerin\nve ilk düşen dişin duruyor.",
+      "prompt": "On a wooden table beside a rainy window, an old open cardboard box holds tiny red baby shoes and children's crayon drawings of a sun and a house, a warm lamp glowing beside it."
+    },
+    {
+      "text": "Sen her şeyi atarak büyüdün;\no her şeyini sakladı.",
+      "prompt": "In a garden on a golden autumn afternoon, {MOM} kneels with open arms and a joyful smile as {KID} toddles toward her in tiny red shoes, falling autumn leaves."
+    },
+    {
+      "text": "Bazı akşamlar o kutuyu açar;\nseni yeniden küçük görmek için.",
+      "prompt": "On a rainy autumn evening, {OLDMOM} sits at a wooden table by the window, looking with a tender, nostalgic smile at the open cardboard box in front of her, a lamp glowing, rain on the glass."
+    },
+    {
+      "text": "Bu hafta git; kutuyu birlikte açın, o anlatsın.\nBunu annene gönder; seni senden iyi o hatırlıyor.",
+      "prompt": "On a rainy autumn evening, {SON} on the left and {OLDMOM} on the right sit together at the wooden table looking into the open cardboard box, she laughs while telling a story, warm lamp light."
+    }
+  ],
+  "caption": "Seni kim saklıyor?\n\nSen unuttukça annen hatırlamaya devam ediyor. 🤍\n\nBunu annene gönder; seni senden iyi o hatırlıyor.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#anılar",
+    "#özlem"
+  ]
+}
