@@ -1,0 +1,39 @@
+{
+  "id": "091",
+  "slug": "hava_durumu",
+  "title": "Hava durumu",
+  "characters": {
+    "MOM": "a mother in her sixties with short wavy grey hair, wearing a moss green cardigan over a cream blouse",
+    "SON": "a man of about thirty with curly dark brown hair, wearing a long navy blue coat"
+  },
+  "scenes": [
+    {
+      "text": "Annen her akşam, hiç yaşamadığı bir şehrin\nhava durumuna bakıyor.",
+      "prompt": "On a snowy winter evening in a cozy living room, {MOM} sits on the edge of an armchair, leaning forward and watching a small old television whose screen gives off a soft blue glow, snow falling outside the window."
+    },
+    {
+      "text": "Kendi sokağına kar yağmış;\no senin yağmurunu merak ediyor.",
+      "prompt": "On a snowy winter evening, {MOM} stands at the window of a small house, looking far into the distance over snow covered rooftops, warm lamp light behind her, snowflakes falling."
+    },
+    {
+      "text": "Sonra arar: \"Orası soğukmuş, kalın giyin.\"\nSen \"Biliyorum anne\" der, geçersin.",
+      "prompt": "On a rainy winter evening in a big city, {SON} walks quickly along a wet street without an umbrella, his collar turned up, glowing street lamps reflected in the puddles."
+    },
+    {
+      "text": "Koca haritada onun için tek bir şehir var:\nsenin olduğun.",
+      "prompt": "At night in the cozy living room, {MOM} sits in the armchair beside a glowing lamp, a framed photo of a smiling boy with curly hair on the small table next to her, she looks at it tenderly, snow outside the window."
+    },
+    {
+      "text": "Bu akşam onun havasını sen sor.\nBunu annene gönder; içi ısınsın.",
+      "prompt": "On a snowy evening, {SON} on the left stands at the open door of a small house with snow on his coat, and {MOM} on the right welcomes him in the doorway with a joyful smile, warm golden light pouring out."
+    }
+  ],
+  "caption": "Orada hava nasıl?\n\nO haritada tek bir şehre bakıyor: senin olduğun yere. 🤍\n\nBunu annene gönder; bu akşam içi ısınsın.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#gurbet",
+    "#annesevgisi"
+  ]
+}

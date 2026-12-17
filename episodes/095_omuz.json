@@ -1,0 +1,41 @@
+{
+  "id": "095",
+  "slug": "omuz",
+  "title": "Annenin omzu",
+  "characters": {
+    "MOM": "a mother in her mid thirties with long dark wavy hair, wearing a burgundy coat",
+    "GIRL": "a little girl of about six with a light brown ponytail, wearing a yellow raincoat",
+    "OLDMOM": "the same mother, now in her mid sixties with long grey wavy hair, wearing a burgundy coat",
+    "WOMAN": "a woman of about thirty-five with a light brown ponytail, wearing a yellow knitted sweater"
+  },
+  "scenes": [
+    {
+      "text": "Sen omzunda uyurken\nannen saatlerce hiç kıpırdamadı.",
+      "prompt": "On a rainy night inside a bus, {GIRL} on the left sleeps with her head resting on the shoulder of {MOM} on the right, who sits very still and awake, raindrops and blurred lights on the window."
+    },
+    {
+      "text": "Kolu uyuştu, boynu tutuldu;\nuyanma diye yerini bile değiştirmedi.",
+      "prompt": "Late at night inside a dim bus, {MOM} sits upright and tired, gazing out at the dark rainy road, while {GIRL} sleeps peacefully against her side under a small blanket."
+    },
+    {
+      "text": "Sabah \"Geldik mi?\" dedin;\no yorgunluğunu hiç söylemedi.",
+      "prompt": "At sunrise at a small bus station, {MOM} on the right carries a heavy suitcase and smiles, while {GIRL} on the left skips happily beside her, puddles shining in golden light."
+    },
+    {
+      "text": "Yıllar geçti. Şimdi yolda uyuyakalan o;\nbaşı yavaşça senin omzuna düşüyor.",
+      "prompt": "On a rainy evening inside a train, {OLDMOM} on the right sleeps with her head resting on the shoulder of {WOMAN} on the left, who looks at her tenderly, raindrops on the window."
+    },
+    {
+      "text": "Kolun uyuşsa da kıpırdama; sıra sende.\nBunu annene gönder; bir yolculuk borcun var.",
+      "prompt": "At golden sunset after the rain, {WOMAN} on the left and {OLDMOM} on the right sit side by side by a large train window, smiling at green hills and a glowing sky outside."
+    }
+  ],
+  "caption": "Omzunda kim uyudu?\n\nO gece hiç uyumadı; sen uyanma diye. 🤍\n\nBunu annene gönder; ona bir yolculuk borçlusun.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#yolculuk",
+    "#fedakârlık"
+  ]
+}

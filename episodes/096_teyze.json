@@ -1,0 +1,41 @@
+{
+  "id": "096",
+  "slug": "teyze",
+  "title": "Teyzen biliyor",
+  "characters": {
+    "AUNT": "an aunt in her fifties with short curly auburn hair, wearing a turquoise cardigan and a long necklace",
+    "NIECE": "a young woman of about twenty-five with long straight dark hair, wearing an orange sweater",
+    "SISTER1": "a girl of about nine with curly auburn hair, wearing a turquoise dress",
+    "SISTER2": "a girl of about seven with straight dark hair, wearing a white dress with red dots"
+  },
+  "scenes": [
+    {
+      "text": "Teyzen, annenin sana hiç anlatmadığı\nçocukluğunu biliyor.",
+      "prompt": "On a snowy afternoon in a cozy living room, {AUNT} on the left leans closer with a playful, mysterious smile, and {NIECE} on the right listens with wide curious eyes, a lamp glowing between them."
+    },
+    {
+      "text": "Aynı odada uyudular,\naynı elbiseyi sırayla giydiler.",
+      "prompt": "In a soft golden memory, a small old bedroom at night with two little beds side by side, {SISTER1} on the left and {SISTER2} on the right sit on their beds laughing, moonlight through the window."
+    },
+    {
+      "text": "Sana bakarken bazen dalar gider;\nsende kardeşinin küçüklüğünü görür.",
+      "prompt": "On a snowy afternoon, {AUNT} stands by the window of the cozy living room, looking with misty affectionate eyes toward {NIECE}, who laughs on the sofa across the room."
+    },
+    {
+      "text": "Annen kızdığında seni o savunurdu;\nannen üzüldüğünde ilk o gelirdi.",
+      "prompt": "On a snowy evening, {AUNT} walks quickly along a snowy street toward a small house with warm glowing windows, a covered basket on her arm, snowflakes falling."
+    },
+    {
+      "text": "Teyze, annenin çocukluğundan sana kalandır.\nBunu teyzene gönder; bir anı daha anlatsın.",
+      "prompt": "On a snowy evening, {AUNT} on the left and {NIECE} on the right sit on a sofa laughing together, an old photo album open on the low table in front of them, warm lamp light."
+    }
+  ],
+  "caption": "Teyzen neler biliyor?\n\nAnnenin küçüklüğünü en iyi o hatırlar. 🤍\n\nBunu teyzene gönder; bir anı daha anlatsın.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#teyze",
+    "#teyzem",
+    "#kızkardeş",
+    "#aile"
+  ]
+}

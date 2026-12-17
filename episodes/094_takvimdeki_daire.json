@@ -1,0 +1,39 @@
+{
+  "id": "094",
+  "slug": "takvimdeki_daire",
+  "title": "Takvimdeki daire",
+  "characters": {
+    "GRANDPA": "an old grandfather with white hair, a short white beard and round glasses, wearing a grey wool vest over a light blue shirt",
+    "GRANDSON": "a young man of about twenty-five with short reddish brown hair, wearing a dark green winter jacket"
+  },
+  "scenes": [
+    {
+      "text": "Dedenin takviminde tek bir gün işaretli:\nsenin geleceğin gün.",
+      "prompt": "On a snowy winter morning in a small village room, {GRANDPA} stands in front of a simple blank wall calendar with one red circle on it, smiling softly, a wood stove glowing nearby."
+    },
+    {
+      "text": "Her sabah bir gün daha eksiltir,\nsobanın başında seni düşünür.",
+      "prompt": "On a snowy winter morning, {GRANDPA} sits in an old armchair beside a glowing wood stove, looking toward the window with quiet hope, a sleeping cat on the rug."
+    },
+    {
+      "text": "Sen \"Bu hafta olmadı dede\" dersin;\no hemen \"Olsun\" der.",
+      "prompt": "On a snowy evening, {GRANDPA} sits alone at a wooden table set with two empty tea glasses, an old telephone on the table, looking down with a small sad smile, warm lamp light."
+    },
+    {
+      "text": "Sonra kalemi alır,\ndaireyi bir sonraki haftaya çizer.",
+      "prompt": "At night in the small village room, {GRANDPA} stands facing the blank wall calendar, seen from behind, a warm lamp glowing beside him, snow falling outside the dark window."
+    },
+    {
+      "text": "Bu sefer o daire boşa çıkmasın.\nBunu dedesi yol gözleyen birine gönder.",
+      "prompt": "On a bright snowy day, {GRANDSON} on the left walks up the snowy garden path with a backpack, and {GRANDPA} on the right stands at the open door of the village house, beaming with joy."
+    }
+  ],
+  "caption": "Deden gün sayıyor.\n\n\"Olsun\" der ama o günü yeniden işaretler. 🤍\n\nBunu dedesi yol gözleyen birine gönder.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#dede",
+    "#dedem",
+    "#torun",
+    "#özlem"
+  ]
+}

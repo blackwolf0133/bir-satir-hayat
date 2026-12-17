@@ -1,0 +1,41 @@
+{
+  "id": "093",
+  "slug": "annenin_annesi",
+  "title": "Annenin annesi",
+  "characters": {
+    "MOM": "a mother in her late fifties with shoulder-length dark hair streaked with grey, wearing a mustard yellow knitted sweater",
+    "DAUGHTER": "a woman of about twenty-eight with a short black bob haircut, wearing a dusty pink sweater",
+    "GRANDMA": "a kind old village woman with a white headscarf and a long blue floral dress",
+    "CHILD": "a little girl of about six with two dark braids, wearing a mustard yellow dress"
+  },
+  "scenes": [
+    {
+      "text": "Annen de annesini özlüyor;\nama bunu sana hiç söylemedi.",
+      "prompt": "On a rainy evening, {MOM} sits alone by the window in a quiet room, a folded white headscarf lying on the small table beside her, looking at the rain with gentle longing, warm lamp light."
+    },
+    {
+      "text": "Bir yemeğin tadına bakar,\n\"Annemin yaptığı gibi olmadı\" deyip susar.",
+      "prompt": "On a rainy evening in a warm kitchen, {MOM} stands still beside a steaming pot on the stove, lost in thought, rain streaming down the window behind her."
+    },
+    {
+      "text": "Sen o an sadece yemeği duydun;\no ise annesini anlatıyordu.",
+      "prompt": "On a rainy evening in a warm kitchen, {DAUGHTER} on the left sits at the table looking down at a book, while {MOM} on the right stands by the stove with her back turned, quiet and thoughtful."
+    },
+    {
+      "text": "Bir zamanlar o da küçüktü;\nkapıda onu bekleyen bir annesi vardı.",
+      "prompt": "In a soft golden memory of a spring afternoon, {CHILD} runs along a garden path toward {GRANDMA}, who waits smiling at the door of an old stone village house, blossoming trees."
+    },
+    {
+      "text": "Bu akşam ona anneanneni sor, uzun uzun dinle.\nBunu annene gönder; o da birinin çocuğu.",
+      "prompt": "On a rainy evening, {MOM} on the left and {DAUGHTER} on the right sit side by side on a sofa, an old photo album open on the low table in front of them, the mother talking with a tender smile, warm lamp light."
+    }
+  ],
+  "caption": "Annen kimi özlüyor?\n\nSana anne olan kadın, hâlâ kendi annesinin çocuğu. 🤍\n\nBunu annene gönder; bu akşam onu dinleyeceğini bilsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#anne",
+    "#annem",
+    "#anneanne",
+    "#özlem"
+  ]
+}

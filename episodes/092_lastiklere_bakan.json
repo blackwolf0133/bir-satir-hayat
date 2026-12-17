@@ -1,0 +1,39 @@
+{
+  "id": "092",
+  "slug": "lastiklere_bakan",
+  "title": "Lastiklere bakan",
+  "characters": {
+    "FATHER": "a father in his sixties with grey hair and a thick grey mustache, wearing a dark red checkered shirt and a brown vest",
+    "DAUGHTER": "a woman of about thirty with a long brown ponytail, wearing a light blue coat"
+  },
+  "scenes": [
+    {
+      "text": "Sen yola çıkmadan baban neden\nhep arabanın etrafında bir tur atar?",
+      "prompt": "On an early autumn morning, {FATHER} walks slowly around a small white car parked in front of a village house, looking it over carefully, golden leaves on the ground."
+    },
+    {
+      "text": "Lastiklere bakar, camları siler,\nsen görmeden depoyu doldurur.",
+      "prompt": "On an early autumn morning, {FATHER} wipes the windshield of the small white car with a cloth, a bucket on the ground beside him, yellow leaves falling from a tree."
+    },
+    {
+      "text": "Sen \"Daha dün baktırdım baba\" dersin;\no yine de eğilip bakar.",
+      "prompt": "On an autumn morning, {FATHER} on the left crouches beside the front wheel of the small white car, while {DAUGHTER} on the right stands next to a suitcase, watching him with a small smile."
+    },
+    {
+      "text": "Çünkü yolda seni koruyamaz;\nelinden gelen, seni sağlam uğurlamaktır.",
+      "prompt": "On an autumn morning, the small white car drives away down a long road lined with golden trees, and {FATHER} stands alone at the garden gate, seen from behind, watching it go."
+    },
+    {
+      "text": "Babalar \"Gitme\" demez, lastiklere bakar.\nBunu babana gönder; varınca ilk onu ara.",
+      "prompt": "At golden autumn sunset, {FATHER} sits on a wooden bench in front of the village house, a phone lying beside him on the bench, smiling with relief toward the empty road."
+    }
+  ],
+  "caption": "Lastiklere kim baktı?\n\nBazı babalar \"Gitme\" diyemez, arabanın etrafında bir tur daha atar. 🤍\n\nBunu babana gönder; varınca ilk onu arayacağını bilsin.",
+  "hashtags": [
+    "#birsatırhayat",
+    "#baba",
+    "#babam",
+    "#yolculuk",
+    "#babasevgisi"
+  ]
+}
